@@ -1,0 +1,127 @@
+[
+  {
+    "name": "index",
+    "url": "/",
+    "action": "views/index.html",
+    "method": "GET",
+    "middleware": "MyAppSession"
+  },
+   {
+    "name": "sys.menu",
+    "url": "/menu",
+    "action": "controllers/menu_tweb.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "sys.login",
+    "url": "/login",
+    "action": "controllers/login_tweb.prg",
+    "method": "GET",
+    "middleware": "MyAppSession"
+  },
+  {
+    "name": "sys.logout",
+    "url": "/logout",
+    "action": "controllers/logout_tweb.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "sys.auth",
+    "url": "/auth",
+    "action": "controllers/auth_tweb.prg",
+    "method": "POST",
+    "middleware": "MyAppLogin"
+  },
+  {
+    "name": "main",
+    "url": "/main",
+    "action": "controllers/main.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.search",
+    "url": "/customer/search",
+    "action": "controllers/modules/customer.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.data",
+    "url": "/customer/data",
+    "action": "controllers/modules/customer_data.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.new",
+    "url": "/customer/new",
+    "action": "controllers/modules/customer_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.edit",
+    "url": "/customer/edit",
+    "action": "controllers/modules/customer_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.view",
+    "url": "/customer/view",
+    "action": "controllers/modules/customer_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "customer.save",
+    "url": "/customer/save",
+    "action": "controllers/modules/customer_save.prg",
+    "method": "POST",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "module_a",
+    "url": "/module_a",
+    "action": "controllers/modules/module_a.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "module_b",
+    "url": "/module_b",
+    "action": "controllers/modules/module_b.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "module_c",
+    "url": "/module_c",
+    "action": "controllers/modules/module_c.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "prueba.tweb",
+    "url": "/prueba_tweb",
+    "action": "controllers/prueba_tweb.prg",
+    "method": "GET"
+  },
+  {
+    "name": "producto.index",
+    "url": "/producto",
+    "action": "controllers/producto.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "producto.api",
+    "url": "/producto/api",
+    "action": "controllers/producto_api.prg",
+    "method": "POST",
+    "middleware": "MyAppAuth"
+  }
+]

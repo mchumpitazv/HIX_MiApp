@@ -1,0 +1,89 @@
+@args cNombre = 'Usuario', cSubtitulo = 'Perfil', hPermisos = NIL
+@prg
+#include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oNav, oForm, hItem, cClave, lPermitido, cAction, cLabelItem, cIcono
+   LOCAL cInicial := Upper( Left( AllTrim( cNombre ), 1 ) )
+   LOCAL aMenu := { ;
+      { "titulo" => "Clientes",  "ruta" => URoute( "customer.search" ), "icono" => '<i class="fa fa-users"></i>',         "badge" => "SQL",     "color" => "badge-danger",             "clave" => "customers" }, ;
+      { "titulo" => "Productos", "ruta" => URoute( "producto.index" ),  "icono" => '<i class="fa fa-box"></i>',           "badge" => "Stock",   "color" => "badge-primary",            "clave" => "producto"  }, ;
+      { "titulo" => "Módulo A",  "ruta" => URoute( "module_a" ),        "icono" => '<i class="fa fa-chart-line"></i>',    "badge" => "Sales",   "color" => "badge-success",            "clave" => "sales"     }, ;
+      { "titulo" => "Módulo B",  "ruta" => URoute( "module_b" ),        "icono" => '<i class="fa fa-file-alt"></i>',      "badge" => "Reports", "color" => "badge-info",               "clave" => "reports"   }, ;
+      { "titulo" => "Módulo C",  "ruta" => URoute( "module_c" ),        "icono" => '<i class="fa fa-shopping-cart"></i>', "badge" => "Compras", "color" => "badge-warning text-white", "clave" => "purchases" } ;
+   }
+
+   IF ValType( hPermisos ) != "H"
+      hPermisos := { => }
+   ENDIF
+
+   DEFINE WEB oWeb TITLE 'Cashiar - Menú Principal'
+
+      oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+      // =========================================================================
+      // BARRA SUPERIOR + SIDEBAR RESPONSIVE NATIVO DE UT / TWEB
+      // =========================================================================
+      NAV oNav ID 'nav_main' TITLE 'Cashiar Enterprise' BURGUERLEFT SIDEBAR OF oWeb
+
+         MENUITEM HEADER ( cNombre + ' (' + cSubtitulo + ')' ) OF oNav
+         MENUITEM SEPARATOR OF oNav
+
+         MENUITEM 'Home' ICON '<i class="fa fa-home"></i>' ACTION 'MostrarDashboard()' ACTIVE OF oNav
+
+         MENUITEM HEADER 'MÓDULOS DEL SISTEMA' OF oNav
+
+         FOR EACH hItem IN aMenu
+            cClave     := hItem[ "clave" ]
+            lPermitido := hb_HHasKey( hPermisos, cClave ) .AND. !Empty( hPermisos[ cClave ] )
+
+            IF lPermitido
+               cLabelItem := hItem[ "titulo" ] + ' <span class="badge ' + hItem[ "color" ] + ' ml-1">' + hItem[ "badge" ] + '</span>'
+               cIcono     := hItem[ "icono" ]
+               cAction    := "IrModulo('" + hItem[ "ruta" ] + "', '" + hItem[ "titulo" ] + "')"
+
+               MENUITEM ( cLabelItem ) ICON ( cIcono ) ACTION ( cAction ) OF oNav
+            ENDIF
+         NEXT
+
+         MENUITEM SEPARATOR OF oNav
+
+         MENUITEM 'Cerrar Sesión' ;
+            ICON '<i class="fa fa-sign-out-alt text-danger"></i>' ;
+            ROUTE URoute( "sys.logout" ) ;
+            CONFIRM '¿Estás seguro de que deseas salir del sistema?' OF oNav
+
+      // =========================================================================
+      // ÁREA DE CONTENIDO PRINCIPAL (DASHBOARD + CONTENEDOR DE MÓDULOS)
+      // =========================================================================
+      DEFINE FORM oForm ID 'frm_menu' API '/menu' OF oWeb
+
+         INIT FORM oForm CLASS 'container-fluid pt-3 pb-4'
+
+            ROW oForm ID 'zona_dashboard' CLASS 'mx-0'
+               COL oForm GRID 12
+                  SAY VALUE '<div class="jumbotron bg-white shadow-sm border">' + ;
+                            '<h4>Bienvenido, ' + cNombre + '</h4>' + ;
+                            '<p class="lead">Seleccione una opción del menú lateral para comenzar.</p>' + ;
+                            '<hr class="my-3">' + ;
+                            '<h5>Dashboard</h5>' + ;
+                            '<p class="text-muted mb-0">Utilice los accesos de la izquierda para gestionar Clientes, Productos y Operaciones sin salir de esta pantalla.</p>' + ;
+                            '</div>' ;
+                      GRID 12 CLASS 'p-0' OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+            ROW oForm ID 'zona_modulo' CLASS 'mx-0 d-none'
+               COL oForm GRID 12 CLASS 'bg-white rounded shadow-sm p-2 border'
+                  SAY ID 'lbl_titulo_modulo' VALUE '' GRID 12 CLASS 'px-2 pt-1 pb-2 border-bottom font-weight-bold text-primary' OF oForm
+                  SAY ID 'contenedor_iframe' VALUE '' GRID 12 CLASS 'p-0 pt-2' OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+         ENDFORM oForm
+
+         HTML oForm
+            <script src="/public/js/menu_tweb.js?v=2"></script>
+         ENDTEXT
+
+   INIT WEB oWeb RETURN
+@endprg

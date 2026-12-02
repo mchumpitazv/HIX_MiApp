@@ -1,0 +1,56 @@
+@args cUser = '', msg_error = ''
+<div id="csrf_box" style="display:none;">
+@csrf
+</div>
+@prg
+#include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm
+
+   DEFINE WEB oWeb TITLE 'Cashiar - Login'
+
+      oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+      DEFINE FORM oForm ID 'frm_login' API '/login' OF oWeb
+
+         INIT FORM oForm CLASS 'container min-vh-100 d-flex align-items-center justify-content-center py-3'
+
+            ROW oForm CLASS 'w-100 justify-content-center m-0'
+               COL oForm ID 'card_login' GRID 12 CLASS 'card shadow-sm p-4 bg-white mx-auto'
+
+                  SAY VALUE '<h4><i class="fa fa-wallet text-primary mr-2"></i> Cashiar</h4>' ;
+                      ALIGN 'center' GRID 12 OF oForm
+
+                  IF !Empty( msg_error )
+                     SAY VALUE msg_error CLASS 'alert alert-danger' GRID 12 OF oForm
+                  ENDIF
+
+                  GET ID 'username' VALUE cUser LABEL 'Usuario' ;
+                      PLACEHOLDER 'Ingresa tu usuario...' GRID 12 PROP 'name="username"' OF oForm
+
+                  GET ID 'password' VALUE '' LABEL 'Contraseña' TYPE 'password' ;
+                      PLACEHOLDER '••••••••' GRID 12 PROP 'name="password"' OF oForm
+
+                  DEFINE BUTTON GROUP OF oForm
+                     BUTTON GROUP ID 'btn_login' LABEL ' Log in' ;
+                            ICON '<i class="fa fa-sign-in-alt"></i>' ;
+                            CLASS 'btn btn-primary btn-block mt-2' ;
+                            ACTION 'EnviarLogin()' OF oForm
+                  ENDGROUP OF oForm
+
+                  SAY VALUE '<a href="/forgot-password" class="text-muted float-left">Forgot Password?</a>' + ;
+                            '<a href="/register" class="font-weight-bold float-right">Register</a>' ;
+                      CLASS 'small mt-3' GRID 12 OF oForm
+
+               ENDCOL oForm
+            ENDROW oForm
+
+         ENDFORM oForm
+
+         HTML oWeb
+            <script src="/public/js/login_tweb.js"></script>
+         ENDTEXT
+
+   INIT WEB oWeb RETURN
+@endprg
+

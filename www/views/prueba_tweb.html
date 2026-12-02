@@ -1,0 +1,46 @@
+@args cTitulo = '', cUsuario = ''
+@prg
+#include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm
+
+   DEFINE WEB oWeb TITLE cTitulo
+
+      oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+      DEFINE FORM oForm ID 'mi_formulario' API '' OF oWeb
+
+         HTML oForm
+            <div class="container mt-4">
+               <h3><i class="fa fa-rocket"></i> <$ cTitulo $></h3>
+               <hr>
+            </div>
+         ENDTEXT
+
+         INIT FORM oForm
+
+            ROW oForm
+               COL oForm GRID 6
+                  GET ID 'nombre' VALUE cUsuario LABEL 'Nombre de Usuario' PLACEHOLDER 'Escribe tu nombre...' OF oForm
+               ENDCOL oForm
+
+               COL oForm GRID 6
+                  GET ID 'email' VALUE '' LABEL 'Correo Electrónico' PLACEHOLDER 'usuario@dominio.com' OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+            ROW oForm
+               COL oForm GRID 12
+                  BUTTON ID 'btn_guardar' LABEL ' Guardar Datos' ICON '<i class="fa fa-save"></i>' ;
+                         CLASS 'btn btn-primary mt-3' ACTION 'GuardarDatos()' OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+            HTML oWeb
+               <script src="/public/js/prueba_tweb.js"></script>
+            ENDTEXT
+
+         ENDFORM oForm
+
+   INIT WEB oWeb RETURN
+@endprg

@@ -1,0 +1,220 @@
+@args cName = '', hUser = {=>}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clientes | HIX Enterprise</title>
+  <link rel="stylesheet" href="/public/css/main.css">
+  <link rel="stylesheet" href="/public/css/customer.css">
+</head>
+<body>
+  <div class="app-shell">
+    @view 'common/sidebar.html'
+
+    <div class="content-panel">
+      @view 'common/navbar.html'
+
+      
+      <main class="page-content customers-page">
+        <section class="module-titlebar">
+          <div>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="/main" class="breadcrumb-link">Home</a>
+              <span class="breadcrumb-separator" aria-hidden="true">›</span>
+              <span class="breadcrumb-current" aria-current="page">Clientes</span>
+            </nav>
+            <h1>Clientes</h1>
+            <p>Gestión y consulta de clientes registrados.</p>
+          </div>
+          <a class="btn-primary" id="btnNewCustomer" href="/customer/new">
+            <span class="btn-plus">+</span> Nuevo cliente
+          </a>
+        </section>
+
+        <section class="customer-grid-card">
+          <div class="grid-toolbar">
+            <div class="grid-toolbar-left">
+              <label>Mostrar
+                <select id="pageSize">
+                  <option value="10">10</option>
+                  <option value="25">25</option>
+                  <option value="50">50</option>
+                </select>
+                registros
+              </label>
+            </div>
+            <div class="grid-toolbar-right">
+              <label for="customerSearch">Buscar:</label>
+              <div class="search-box">
+                <span>⌕</span>
+                <input id="customerSearch" type="search" placeholder="Buscar cliente...">
+              </div>
+            </div>
+          </div>
+
+          <div class="customer-table-wrap">
+            <table class="customer-table">
+              <thead>
+                <tr>
+                  <th class="col-id">ID</th>
+                  <th>CLIENTE</th>
+                  <th>DIRECCIÓN</th>
+                  <th>CIUDAD / ESTADO</th>
+                  <th>ZIP</th>
+                  <th>FECHA INGRESO</th>
+                  <th>ESTADO CIVIL</th>
+                  <th class="col-actions">ACCIONES</th>
+                </tr>
+              </thead>
+              <tbody id="customerRows">
+                <tr><td colspan="8" class="table-message">Cargando clientes...</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid-footer">
+            <div id="gridInfo">Cargando registros...</div>
+            <div class="pagination" id="pagination"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+  // Sidebar compartido: marca automáticamente el módulo activo según la ruta actual.
+  (function () {
+    const path = location.pathname;
+    document.querySelectorAll('.sidebar .nav-item[href]').forEach(item => {
+      const href = item.getAttribute('href');
+      if (href && href !== '#' && (path === href || (href === '/customer/search' && path.startsWith('/customer/')))) {
+        item.classList.add('active');
+      }
+    });
+  })();
+
+(function () {
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('sidebarOverlay');
+  const open = () => { sidebar.classList.add('open'); overlay.classList.add('active'); };
+  const close = () => { sidebar.classList.remove('open'); overlay.classList.remove('active'); };
+  const toggle = document.getElementById('sidebarToggle');
+  const closeBtn = document.getElementById('sidebarClose');
+  if (toggle) toggle.addEventListener('click', open);
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  if (overlay) overlay.addEventListener('click', close);
+
+  const night = document.getElementById('nightMode');
+  const applyNight = () => {
+    const enabled = localStorage.getItem('hix-night-mode') === '1';
+    document.body.classList.toggle('night', enabled);
+    document.getElementById('nightToggle').classList.toggle('on', enabled);
+  };
+  if (night) night.addEventListener('click', () => {
+    localStorage.setItem('hix-night-mode',
+      document.body.classList.contains('night') ? '0' : '1');
+    applyNight();
+  });
+  applyNight();
+
+  let customers = [];
+  let filtered = [];
+  let currentPage = 1;
+
+  const rows = document.getElementById('customerRows');
+  const search = document.getElementById('customerSearch');
+  const pageSize = document.getElementById('pageSize');
+  const info = document.getElementById('gridInfo');
+  const pagination = document.getElementById('pagination');
+
+  function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, c =>
+      ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
+  }
+
+  function render() {
+    const size = Number(pageSize.value);
+    const total = filtered.length;
+    const pages = Math.max(1, Math.ceil(total / size));
+    if (currentPage > pages) currentPage = pages;
+
+    const start = (currentPage - 1) * size;
+    const page = filtered.slice(start, start + size);
+
+    if (!page.length) {
+      rows.innerHTML = '<tr><td colspan="8" class="table-message">No se encontraron clientes.</td></tr>';
+    } else {
+      rows.innerHTML = page.map(c => {
+        const fullName = [c.FIRST, c.LAST].filter(Boolean).join(' ');
+        const initial = (c.FIRST || c.LAST || '?').trim().charAt(0).toUpperCase();
+        return `<tr>
+          <td class="customer-id">${escapeHtml(c.ID)}</td>
+          <td>
+            <div class="customer-name">
+              <span class="customer-avatar">${escapeHtml(initial)}</span>
+              <div><strong>${escapeHtml(fullName)}</strong><small>Cliente</small></div>
+            </div>
+          </td>
+          <td>${escapeHtml(c.STREET)}</td>
+          <td>${escapeHtml(c.CITY)}${c.STATE ? ', ' + escapeHtml(c.STATE) : ''}</td>
+          <td>${escapeHtml(c.ZIP)}</td>
+          <td>${escapeHtml(c.HIREDATE)}</td>
+          <td><span class="marital-badge ${c.MARRIED ? 'married' : 'single'}">${c.MARRIED ? 'Casado' : 'Soltero'}</span></td>
+          <td class="row-actions">
+            <a class="action-view" href="/customer/view?id=${encodeURIComponent(c.ID)}" title="Ver cliente" aria-label="Ver cliente">◉</a>
+            <a class="action-edit" href="/customer/edit?id=${encodeURIComponent(c.ID)}" title="Editar cliente" aria-label="Editar cliente">✎</a>
+          </td>
+        </tr>`;
+      }).join('');
+    }
+
+    const from = total ? start + 1 : 0;
+    const to = Math.min(start + size, total);
+    info.textContent = `Mostrando ${from} a ${to} de ${total} registros`;
+
+    let html = '';
+    html += `<button ${currentPage === 1 ? 'disabled' : ''} data-page="${currentPage - 1}">‹</button>`;
+    const first = Math.max(1, currentPage - 2);
+    const last = Math.min(pages, first + 4);
+    for (let p = first; p <= last; p++) {
+      html += `<button class="${p === currentPage ? 'active' : ''}" data-page="${p}">${p}</button>`;
+    }
+    html += `<button ${currentPage === pages ? 'disabled' : ''} data-page="${currentPage + 1}">›</button>`;
+    pagination.innerHTML = html;
+  }
+
+  function applyFilter() {
+    const q = search.value.trim().toLowerCase();
+    filtered = !q ? customers : customers.filter(c =>
+      Object.values(c).join(' ').toLowerCase().includes(q)
+    );
+    currentPage = 1;
+    render();
+  }
+
+  search.addEventListener('input', applyFilter);
+  pageSize.addEventListener('change', () => { currentPage = 1; render(); });
+  pagination.addEventListener('click', e => {
+    const button = e.target.closest('button[data-page]');
+    if (!button || button.disabled) return;
+    currentPage = Number(button.dataset.page);
+    render();
+  });
+
+  fetch('/customer/data')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(data => {
+      customers = Array.isArray(data) ? data : [];
+      filtered = customers.slice();
+      render();
+    })
+    .catch(() => {
+      rows.innerHTML = '<tr><td colspan="8" class="table-message table-error">No fue posible cargar Customer.dbf.</td></tr>';
+      info.textContent = '0 registros';
+    });
+
+})();
+</script>
+</body>
+</html>

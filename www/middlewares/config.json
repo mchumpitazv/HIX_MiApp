@@ -1,0 +1,29 @@
+{
+  "load": [
+    "myappauth.prg",
+    "myapplogin.prg",
+    "myappsession.prg"
+  ],
+  "setup": {
+    "auth": {
+      "session_user_key": "_auth_user",
+      "roles_key":        "roles",
+      "redirect_login":   "/login",
+      "redirect_accept":  "/menu"
+    },
+    "session": {
+      "cookie":   "HIXNEW3SID",
+      "ttl":      3600,
+      "max":      100,
+      "storage":  "memory"
+    },
+    "csrf": {
+      "redirect": "/login",
+      "ttl":      3600
+    },
+    "ratelimit": {
+      "ip_per_min": 300,
+      "window_s":   60
+    }
+  }
+}

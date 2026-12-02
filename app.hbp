@@ -1,0 +1,36 @@
+# ============================================================
+# app.hbp — Proyecto HIX + TWeb (MSVC64)
+# ============================================================
+
+-n
+-w1
+-es2
+-inc
+-head=full
+-mt
+-workdir=.hbmk/${hb_compiler}/app
+
+-hbexe
+-oapp
+
+# Main
+src/app.prg
+src/tweb_bridge.prg
+
+# Resources file
+{msvc64}app.res
+{mingw64}app.rc
+
+# Archivos HBX (Diccionario de funciones para scripts web)
+{win}${hix}\hix_server.hbx
+{win}${ut}\tweb.hbx
+{win}c:\HIX_harbour\msvc64\include\harbour.hbx
+{win}c:\HIX_harbour\msvc64\contrib\hbcurl\hbcurl.hbx
+{win}c:\HIX_harbour\msvc64\contrib\hbhpdf\hbhpdf.hbx
+
+# Libreria HIX Server
+${hix}/hix_server.hbc
+
+# Libreria TWeb (MSVC64)
+-L${ut}/lib/tweb/msvc64
+-ltweb

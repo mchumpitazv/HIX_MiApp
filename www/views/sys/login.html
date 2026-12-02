@@ -1,0 +1,95 @@
+@args cUser = '', msg_error = ''
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cashiar - Login</title>
+  <link rel="shortcut icon" type="image/png" href="/public/images/logo.png"/>
+  <link rel="stylesheet" href="/public/css/login.css">
+</head>
+<body>
+
+  <div class="login-wrapper">
+    <div class="login-card">
+
+      <!-- Logo / Brand -->
+      <div class="login-logo">
+        <div class="brand-icon">
+          <!-- Cashiar-style chart icon -->
+          <svg viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="30" height="30" rx="6" fill="#1a1a2e"/>
+            <polyline points="5,25 12,16 18,20 25,10" stroke="#f9c74f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <polygon points="22,8 29,8 29,15" fill="#7c5cbf"/>
+          </svg>
+        </div>
+        <span class="brand-name">Cashiar</span>
+      </div>
+
+      <!-- Error message -->
+      @if !empty( msg_error )
+        <div class="alert-error">
+          <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+          </svg>
+          {{ msg_error }}
+        </div>
+      @endif
+
+      <!-- Login Form -->
+      <form method="post" action="/auth">
+        @csrf
+
+        <!-- Username -->
+        <div class="form-group">
+          <input
+            id="username"
+            type="text"
+            class="form-control"
+            name="username"
+            placeholder="Admin"
+            required
+            value="{{ cUser }}"
+            autocomplete="username"
+          >
+          <span class="form-icon">
+            <!-- Person icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <input
+            id="password"
+            type="password"
+            class="form-control"
+            name="password"
+            placeholder="Password"
+            required
+            autocomplete="current-password"
+          >
+        </div>
+
+        <!-- Forgot Password -->
+        <a href="#" class="forgot-link">Forgot Password?</a>
+
+        <!-- Submit -->
+        <button id="btn-login" type="submit" class="btn-login">Log in</button>
+
+      </form>
+
+      <!-- Register -->
+      <p class="register-text">
+        Have not an account? <a href="#">Register</a>
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>

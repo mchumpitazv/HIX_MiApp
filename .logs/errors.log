@@ -1,0 +1,808 @@
+=== Error #1 — 21/10/26 17:49:07 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_a'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #2 — 21/10/26 17:49:15 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_b'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #3 — 21/10/26 17:49:22 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_c'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #1 — 09/11/26 16:30:07 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_a'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #1 — 09/11/26 19:18:47 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #2 — 09/11/26 19:18:48 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #1 — 10/11/26 15:08:13 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #2 — 10/11/26 15:08:16 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #3 — 10/11/26 15:11:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #4 — 10/11/26 15:13:56 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #5 — 10/11/26 15:21:56 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #6 — 10/11/26 15:21:58 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #7 — 10/11/26 15:22:22 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #8 — 10/11/26 15:22:23 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : line 11
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #1 — 10/11/26 15:34:44 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #2 — 10/11/26 15:34:46 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #1 — 10/11/26 15:38:21 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #2 — 10/11/26 15:38:22 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #3 — 10/11/26 15:44:41 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #4 — 10/11/26 15:48:15 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #5 — 10/11/26 15:48:19 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #1 — 10/11/26 15:48:59 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #2 — 10/11/26 15:49:01 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #3 — 10/11/26 15:56:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: File not found: \prueba_tweb_view.html
+Operation  : 
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #4 — 10/11/26 15:57:31 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: @PRG opened at line 2 was never closed (missing @ENDPRG)
+Operation  : line 2
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #5 — 10/11/26 18:27:19 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Can't open #include file 'tweb.ch'
+Operation  : F0029
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #6 — 10/11/26 18:36:49 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: File not found: \prueba_tweb_view.html
+Operation  : 
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #7 — 10/11/26 18:37:12 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UINLINEPRG
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #8 — 10/11/26 18:37:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #9 — 10/11/26 18:38:17 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'WEB'"
+Operation  : line 15
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #10 — 10/11/26 18:39:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UINLINEPRG
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #11 — 10/11/26 18:41:44 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UINLINEPRG
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #12 — 10/11/26 18:42:23 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UINLINEPRG
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #13 — 10/11/26 18:44:36 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UINLINEPRG
+File       : www\controllers\prueba_tweb.prg:0
+
+=== Error #1 — 13/11/26 15:44:58 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #2 — 13/11/26 15:46:50 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #1 — 13/11/26 15:49:50 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #2 — 13/11/26 15:55:28 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #3 — 13/11/26 15:59:39 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #4 — 13/11/26 16:07:32 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #5 — 13/11/26 16:07:33 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 62
+File       : www\controllers\producto.prg:0
+
+=== Error #6 — 13/11/26 16:11:19 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'PRODUCTOMODEL'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/producto_model.prg:0
+
+=== Error #7 — 13/11/26 16:52:26 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'PRODUCTOMODEL'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/producto_model.prg:0
+
+=== Error #8 — 13/11/26 16:53:16 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'PRODUCTOMODEL'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/producto_model.prg:0
+
+=== Error #9 — 13/11/26 16:53:19 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'PRODUCTOMODEL'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/producto_model.prg:0
+
+=== Error #10 — 13/11/26 17:01:25 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : CREATEOBJECT
+File       : www\controllers\producto_listar.prg:0
+
+=== Error #11 — 13/11/26 17:01:38 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : CREATEOBJECT
+File       : www\controllers\producto_listar.prg:0
+
+=== Error #1 — 13/11/26 17:33:25 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : CREATEOBJECT
+File       : www\controllers\producto_api.prg:0
+
+=== Error #2 — 13/11/26 17:36:06 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : CREATEOBJECT
+File       : www\controllers\producto_api.prg:0
+
+=== Error #3 — 13/11/26 17:45:30 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Can't open #include file 'c:/HIX_MiApp/www/models/db_conn.prg'
+Operation  : F0029
+File       : c:/HIX_MiApp/www/models/producto_model.prg:0
+
+=== Error #4 — 13/11/26 17:47:06 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : WIN_OLECREATEOBJECT
+File       : www\controllers\producto_api.prg:0
+
+=== Error #5 — 13/11/26 17:50:31 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : WIN_OLECREATEOBJECT
+File       : www\controllers\producto_api.prg:0
+
+=== Error #1 — 16/11/26 14:40:52 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 46
+File       : www\controllers\login.prg:0
+
+=== Error #1 — 16/11/26 14:42:50 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 46
+File       : www\controllers\login.prg:0
+
+=== Error #2 — 16/11/26 14:46:09 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue 'String'
+Operation  : line 46
+File       : www\controllers\login.prg:0
+
+=== Error #3 — 16/11/26 14:57:59 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'FORM'"
+Operation  : line 19
+File       : www\controllers\login.prg:0
+
+=== Error #4 — 16/11/26 20:11:22 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UCSRF
+File       : www\controllers\login.prg:0
+
+=== Error #1 — 16/11/26 20:11:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UCSRF
+File       : www\controllers\login.prg:0
+
+=== Error #1 — 17/11/26 15:17:09 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Directive '@CSRF' not allowed inside @PRG (line 17, @PRG opened at line 2)
+Operation  : line 17
+File       : www\controllers\login.prg:0
+
+=== Error #1 — 19/11/26 18:10:47 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_a'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #2 — 19/11/26 18:10:52 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_b'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #3 — 19/11/26 18:11:25 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_c'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #4 — 19/11/26 18:11:36 ===
+Subsystem  : Router
+SubCode    : 500
+Severity   : 2
+Description: File not found in route 'module_a'
+Operation  : EvalAction
+File       : src\hix_router.prg:0
+
+=== Error #1 — 24/11/26 14:59:17 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIE
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #2 — 24/11/26 14:59:21 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIE
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #3 — 24/11/26 14:59:27 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIE
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #4 — 24/11/26 15:00:30 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIE
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #5 — 24/11/26 15:02:02 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIES
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #6 — 24/11/26 15:02:03 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIES
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #7 — 24/11/26 15:02:03 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIES
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #8 — 24/11/26 15:02:04 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UGETCOOKIES
+File       : www\controllers\login_tweb.prg:0
+
+=== Error #1 — 24/11/26 15:16:13 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXVALIDATOR:SETMESSAGES
+File       : www\controllers\auth_tweb.prg:0
+
+=== Error #1 — 25/11/26 16:59:14 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UWRITELOG
+File       : www\controllers\auth_tweb.prg:0
+
+=== Error #2 — 25/11/26 17:05:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UWRITELOG
+File       : www\controllers\auth_tweb.prg:0
+
+=== Error #3 — 25/11/26 17:10:28 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : ULOG
+File       : www\controllers\auth_tweb.prg:0
+
+=== Error #1 — 25/11/26 18:32:51 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: File not found: \sys\menu_tweb.html
+Operation  : 
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 25/11/26 18:33:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'NAVBAR'"
+Operation  : line 21
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #2 — 25/11/26 19:15:28 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 25/11/26 19:18:34 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 25/11/26 19:22:43 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #2 — 25/11/26 19:23:34 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #3 — 25/11/26 19:25:50 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 26/11/26 14:16:14 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 26/11/26 14:18:15 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 26/11/26 14:25:01 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #2 — 26/11/26 14:30:34 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #3 — 26/11/26 14:35:08 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Bound error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #4 — 26/11/26 16:10:22 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error ':='
+Operation  : line 76
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #5 — 26/11/26 16:17:48 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXSESSIONPROXY:DELETE
+File       : www\controllers\logout_tweb.prg:0
+
+=== Error #6 — 26/11/26 16:20:54 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXSESSIONPROXY:END
+File       : www\controllers\logout_tweb.prg:0
+
+=== Error #7 — 26/11/26 16:21:27 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXSESSIONPROXY:END
+File       : www\controllers\logout_tweb.prg:0
+
+=== Error #8 — 26/11/26 16:49:36 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXSESSIONPROXY:END
+File       : www\controllers\logout_tweb.prg:0
+
+=== Error #9 — 26/11/26 16:49:47 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Message not found
+Operation  : THIXSESSIONPROXY:END
+File       : www\controllers\logout_tweb.prg:0
+
+=== Error #10 — 26/11/26 18:14:17 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: LOCAL declaration follows executable statement
+Operation  : line 27
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #11 — 26/11/26 18:20:51 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: LOCAL declaration follows executable statement
+Operation  : line 27
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #12 — 26/11/26 18:23:29 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : HB_HHASKEY
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #13 — 26/11/26 18:23:35 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : HB_HHASKEY
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #14 — 26/11/26 18:26:07 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : HB_HHASKEY
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #15 — 26/11/26 18:26:09 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : HB_HHASKEY
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #16 — 26/11/26 18:26:27 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : HB_HHASKEY
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #17 — 26/11/26 19:47:41 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'SIDEBAR'"
+Operation  : line 41
+File       : www\controllers\menu_tweb.prg:0
+

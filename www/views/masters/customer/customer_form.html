@@ -1,0 +1,217 @@
+@args cName = '', hUser = {=>}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cliente | HIX Enterprise</title>
+  <link rel="stylesheet" href="/public/css/main.css">
+  <link rel="stylesheet" href="/public/css/customer_form.css">
+</head>
+<body>
+<div class="app-shell">
+    @view 'common/sidebar.html'
+
+  <div class="content-panel">
+      @view 'common/navbar.html'
+
+    <main class="page-content customer-form-page">
+      <div class="erp-form-shell">
+        <header class="erp-form-topbar">
+          <div class="erp-form-nav">
+            <a href="/customer/search" class="back-link" title="Volver a Clientes">←</a>
+            <div>
+              <nav class="erp-breadcrumb" aria-label="Breadcrumb">
+                <a href="/main">Home</a><span>›</span><a href="/customer/search">Clientes</a><span>›</span><strong id="crumbCurrent">Nuevo</strong>
+              </nav>
+              <div class="record-caption" id="recordCaption">Nuevo registro</div>
+            </div>
+          </div>
+          <div class="erp-actions">
+            <a class="erp-btn erp-btn-ghost" href="/customer/search" id="cancelBtn">Cancelar</a>
+            <button class="erp-btn erp-btn-primary" form="customerForm" type="submit" id="saveBtn">Guardar</button>
+            <a class="erp-btn erp-btn-primary" href="#" id="editBtn" hidden>Editar</a>
+          </div>
+        </header>
+
+        <section class="erp-form-card">
+          <div class="erp-record-header">
+            <div class="record-avatar" id="recordAvatar">C</div>
+            <div class="record-title-block">
+              <span class="record-type">CLIENTE</span>
+              <h1 id="formHeading">Nuevo cliente</h1>
+              <p id="formDescription">Complete la información para crear un nuevo cliente.</p>
+            </div>
+          </div>
+
+          <form id="customerForm" action="/customer/save" method="post">
+            <input type="hidden" name="ID" id="ID">
+
+            <div class="erp-primary-name">
+              <label for="FIRST">Nombre del cliente <span>*</span></label>
+              <div class="name-row">
+                <input id="FIRST" name="FIRST" maxlength="20" placeholder="Nombre" required>
+                <input id="LAST" name="LAST" maxlength="20" placeholder="Apellido" required>
+              </div>
+            </div>
+
+            <div class="erp-section">
+              <div class="erp-section-title"><span>Información general</span></div>
+              <div class="erp-grid erp-grid-2">
+                <div class="erp-field">
+                  <label for="STREET">Dirección</label>
+                  <input id="STREET" name="STREET" maxlength="30" placeholder="Calle, número, barrio...">
+                </div>
+                <div class="erp-field">
+                  <label for="HIREDATE">Fecha de ingreso</label>
+                  <input id="HIREDATE" name="HIREDATE" type="date">
+                </div>
+              </div>
+              <div class="erp-grid erp-grid-3">
+                <div class="erp-field"><label for="CITY">Ciudad</label><input id="CITY" name="CITY" maxlength="30" placeholder="Ciudad"></div>
+                <div class="erp-field"><label for="STATE">Estado</label><input id="STATE" name="STATE" maxlength="2" placeholder="Ej. FL"></div>
+                <div class="erp-field"><label for="ZIP">Código postal</label><input id="ZIP" name="ZIP" maxlength="15" placeholder="Código postal"></div>
+              </div>
+            </div>
+
+            <div class="erp-tabs" role="tablist">
+              <button type="button" class="erp-tab active" data-tab="additional">Información adicional</button>
+              <button type="button" class="erp-tab" data-tab="history">Historial</button>
+              <button type="button" class="erp-tab" data-tab="notes">Notas</button>
+            </div>
+
+            <section class="erp-tab-panel active" data-panel="additional">
+              <div class="erp-grid erp-grid-2">
+                <div class="erp-field">
+                  <label for="MARRIED">Estado civil</label>
+                  <select id="MARRIED" name="MARRIED">
+                    <option value="0">Soltero</option>
+                    <option value="1">Casado</option>
+                  </select>
+                </div>
+                <div class="erp-info-field">
+                  <span>ID del cliente</span>
+                  <strong id="displayId">Se asignará automáticamente</strong>
+                </div>
+              </div>
+            </section>
+            <section class="erp-tab-panel" data-panel="history">
+              <div class="empty-tab">El historial estará disponible cuando agreguemos las transacciones del módulo.</div>
+            </section>
+            <section class="erp-tab-panel" data-panel="notes">
+              <div class="empty-tab">Este espacio queda preparado para futuras notas y observaciones del cliente.</div>
+            </section>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+  // Sidebar compartido: marca automáticamente el módulo activo según la ruta actual.
+  (function () {
+    const path = location.pathname;
+    document.querySelectorAll('.sidebar .nav-item[href]').forEach(item => {
+      const href = item.getAttribute('href');
+      if (href && href !== '#' && (path === href || (href === '/customer/search' && path.startsWith('/customer/')))) {
+        item.classList.add('active');
+      }
+    });
+  })();
+
+(function () {
+  // Tema compartido con el resto de la aplicación.
+  const night = document.getElementById('nightMode');
+  const nightToggle = document.getElementById('nightToggle');
+
+  const applyTheme = () => {
+    const enabled = localStorage.getItem('hix-night-mode') === '1';
+    document.body.classList.toggle('night', enabled);
+    nightToggle?.classList.toggle('on', enabled);
+  };
+
+  if (night) {
+    night.addEventListener('click', () => {
+      const enabled = !document.body.classList.contains('night');
+      localStorage.setItem('hix-night-mode', enabled ? '1' : '0');
+      applyTheme();
+    });
+  }
+
+  applyTheme();
+
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('sidebarOverlay');
+  const open = () => { sidebar.classList.add('open'); overlay.classList.add('active'); };
+  const close = () => { sidebar.classList.remove('open'); overlay.classList.remove('active'); };
+  document.getElementById('sidebarToggle')?.addEventListener('click', open);
+  document.getElementById('sidebarClose')?.addEventListener('click', close);
+  overlay?.addEventListener('click', close);
+
+  const path = location.pathname;
+  const params = new URLSearchParams(location.search);
+  const mode = path.endsWith('/new') ? 'new' : path.endsWith('/view') ? 'view' : 'edit';
+  const id = params.get('id');
+
+  const $ = id => document.getElementById(id);
+  const fields = ['FIRST','LAST','STREET','CITY','STATE','ZIP','HIREDATE','MARRIED'];
+
+  function setMode() {
+    const view = mode === 'view';
+    const edit = mode === 'edit';
+    const title = view ? 'Información del cliente' : edit ? 'Editar cliente' : 'Nuevo cliente';
+    $('formHeading').textContent = title;
+    $('crumbCurrent').textContent = view ? 'Ver cliente' : edit ? 'Editar cliente' : 'Nuevo cliente';
+    $('recordCaption').textContent = view ? 'Consulta de cliente' : edit ? 'Edición de cliente' : 'Nuevo registro';
+    $('formDescription').textContent = view ? 'Consulta la información registrada para este cliente.' : edit ? 'Actualice los datos y guarde los cambios.' : 'Complete la información para crear un nuevo cliente.';
+    if (view) {
+      $('saveBtn').hidden = true;
+      $('editBtn').hidden = false;
+      $('editBtn').href = '/customer/edit?id=' + encodeURIComponent(id || '');
+      fields.forEach(f => $(f).disabled = true);
+    }
+  }
+
+  function dateForInput(v) {
+    if (!v) return '';
+    const p = String(v).split('/');
+    return p.length === 3 ? `${p[2]}-${p[0].padStart(2,'0')}-${p[1].padStart(2,'0')}` : v;
+  }
+
+  function loadCustomer() {
+    if (mode === 'new') return;
+    if (!id) { location.href = '/customer/search'; return; }
+    fetch('/customer/data')
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(data => {
+        const c = (Array.isArray(data) ? data : []).find(x => String(x.ID) === String(id));
+        if (!c) throw new Error('Cliente no encontrado');
+        $('ID').value = c.ID ?? '';
+        $('FIRST').value = c.FIRST ?? '';
+        $('LAST').value = c.LAST ?? '';
+        $('STREET').value = c.STREET ?? '';
+        $('CITY').value = c.CITY ?? '';
+        $('STATE').value = c.STATE ?? '';
+        $('ZIP').value = c.ZIP ?? '';
+        $('HIREDATE').value = dateForInput(c.HIREDATE);
+        $('MARRIED').value = c.MARRIED ? '1' : '0';
+        $('displayId').textContent = '#' + c.ID;
+        $('recordAvatar').textContent = (c.FIRST || c.LAST || 'C').trim().charAt(0).toUpperCase();
+      })
+      .catch(() => { alert('No fue posible cargar el cliente.'); location.href = '/customer/search'; });
+  }
+
+  document.querySelectorAll('.erp-tab').forEach(tab => tab.addEventListener('click', () => {
+    document.querySelectorAll('.erp-tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.erp-tab-panel').forEach(x => x.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(`[data-panel="${tab.dataset.tab}"]`).classList.add('active');
+  }));
+
+  setMode();
+  loadCustomer();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+/* ============================================================
+   CUSTOMER GRID - FULL AVAILABLE HEIGHT + RESPONSIVE
+   ============================================================ */
+
+@media (min-width: 769px) {
+  .content-panel {
+    height: calc(100vh - 24px);
+  }
+
+  .customers-page {
+    height: calc(100vh - 24px - var(--navbar-h));
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .customers-page .module-titlebar {
+    flex: 0 0 auto;
+  }
+
+  .customer-grid-card {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .grid-toolbar,
+  .grid-footer {
+    flex: 0 0 auto;
+  }
+
+  .customer-table-wrap {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+  }
+
+  .customer-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .customers-page {
+    display: block;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .customer-grid-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .customer-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .customer-table {
+    min-width: 900px;
+  }
+
+  .customer-table th,
+  .customer-table td {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .module-titlebar {
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .module-titlebar h1 {
+    font-size: 1.3rem;
+  }
+
+  .grid-toolbar {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .grid-toolbar-left,
+  .grid-toolbar-right,
+  .grid-toolbar-left label {
+    width: 100%;
+  }
+
+  .grid-toolbar select {
+    flex: 1;
+  }
+
+  .search-box {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .grid-footer {
+    padding: 12px 14px;
+    gap: 14px;
+  }
+
+  .pagination {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+
+/* ============================================================
+   CUSTOMER GRID - MOBILE COLUMN PRIORITY
+   Desktop: todas las columnas.
+   Tablet: oculta campos secundarios.
+   Mobile: solo ID, Cliente, Ciudad/Estado y Acciones.
+   ============================================================ */
+
+@media (max-width: 768px) {
+  /* DIRECCIÓN, ZIP, FECHA INGRESO y ESTADO CIVIL */
+  .customer-table th:nth-child(3),
+  .customer-table td:nth-child(3),
+  .customer-table th:nth-child(5),
+  .customer-table td:nth-child(5),
+  .customer-table th:nth-child(6),
+  .customer-table td:nth-child(6),
+  .customer-table th:nth-child(7),
+  .customer-table td:nth-child(7) {
+    display: none;
+  }
+
+  .customer-table {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .customer-table th:nth-child(1),
+  .customer-table td:nth-child(1) {
+    width: 60px;
+  }
+
+  .customer-table th:nth-child(2),
+  .customer-table td:nth-child(2) {
+    width: auto;
+  }
+
+  .customer-table th:nth-child(4),
+  .customer-table td:nth-child(4) {
+    width: 22%;
+  }
+
+  .customer-table th:nth-child(8),
+  .customer-table td:nth-child(8) {
+    width: 72px;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 560px) {
+  /* En teléfonos pequeños también ocultamos CIUDAD / ESTADO */
+  .customer-table th:nth-child(4),
+  .customer-table td:nth-child(4) {
+    display: none;
+  }
+
+  /* Quedan: ID | CLIENTE | ACCIONES */
+  .customer-table th:nth-child(1),
+  .customer-table td:nth-child(1) {
+    width: 52px;
+  }
+
+  .customer-table th:nth-child(8),
+  .customer-table td:nth-child(8) {
+    width: 68px;
+  }
+
+  .customer-table td:nth-child(2) {
+    max-width: 0;
+  }
+
+  .customer-name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .customer-subtitle {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+
+/* ============================================================
+   BREADCRUMB - navegación funcional
+   ============================================================ */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.82rem;
+  line-height: 1;
+}
+
+.breadcrumb-link {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+.breadcrumb-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.breadcrumb-separator {
+  color: var(--color-text-muted);
+  opacity: .7;
+  font-size: 1rem;
+}
+
+.breadcrumb-current {
+  color: var(--color-text);
+  font-weight: 600;
+  pointer-events: none;
+}
+
+
+/* ============================================================
+   CUSTOMER GRID - THEME CONSISTENCY
+   ============================================================ */
+body:not(.night) .customer-grid-card {
+  background: var(--color-white);
+  border-color: #e6eaf0;
+}
+body:not(.night) .grid-toolbar,
+body:not(.night) .grid-footer,
+body:not(.night) .customer-table th,
+body:not(.night) .customer-table td {
+  border-color: #e8ebf0;
+}
+body:not(.night) .customer-table th {
+  background: #f8fafc;
+  color: var(--color-text);
+}
+body:not(.night) .customer-table tbody tr:hover {
+  background: #f8faff;
+}
+body:not(.night) .search-box,
+body:not(.night) .grid-toolbar select {
+  background: #fff;
+  color: var(--color-text);
+  border-color: #dfe3ea;
+}
+
+
+/* ============================================================
+   CUSTOMER GRID - COMPACT ROW HEIGHT
+   ============================================================ */
+@media (min-width: 769px) {
+  .customer-table th {
+    height: 46px;
+  }
+
+  .customer-table td {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .customer-avatar {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+    font-size: .76rem;
+  }
+
+  .customer-name {
+    gap: 9px;
+  }
+
+  .customer-name small {
+    margin-top: 1px;
+    line-height: 1.25;
+  }
+
+  .row-actions button {
+    width: 28px;
+    height: 28px;
+  }
+}

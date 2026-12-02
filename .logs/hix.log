@@ -1,0 +1,950 @@
+[2026-10-21 14:55:51] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 14:55:51] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 14:55:51] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 14:55:51] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 14:55:51] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 14:55:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 15:07:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 15:27:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 15:31:08] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 15:31:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/quit]
+[2026-10-21 15:31:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 15:32:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/quit]
+[2026-10-21 16:00:34] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/hix-admin]
+[2026-10-21 16:00:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/hix-quit]
+[2026-10-21 16:14:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:09:14] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:09:14] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:09:14] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:09:14] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:09:14] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:09:15] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:09:18] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:09:49] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:11:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:11:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:11:36] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:11:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:04] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:11] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:19] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:12:49] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:21:26] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:31:18] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:31:18] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:31:18] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:31:18] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:31:18] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:31:19] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:31:23] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:31:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:31:36] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:32:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:33:07] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:33:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:33:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:33:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:34:02] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:48:08] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:48:08] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:48:08] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:48:08] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:48:08] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-10-21 17:48:09] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:48:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:48:58] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:48:59] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:49:07] [WARN] [router] Route action file not found: 'www\controllers\modules\module_a.prg' in route 'module_a'
+[2026-10-21 17:49:07] [ERROR] [worker_http] Handler error [/module_a]: File not found in route 'module_a' (EvalAction)
+[2026-10-21 17:49:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:49:15] [WARN] [router] Route action file not found: 'www\controllers\modules\module_b.prg' in route 'module_b'
+[2026-10-21 17:49:15] [ERROR] [worker_http] Handler error [/module_b]: File not found in route 'module_b' (EvalAction)
+[2026-10-21 17:49:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:49:22] [WARN] [router] Route action file not found: 'www\controllers\modules\module_c.prg' in route 'module_c'
+[2026-10-21 17:49:22] [ERROR] [worker_http] Handler error [/module_c]: File not found in route 'module_c' (EvalAction)
+[2026-10-21 17:49:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:49:26] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:51:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:51:23] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:51:32] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:53:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:53:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:53:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:53:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:53:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:54:00] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:54:09] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:54:11] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-10-21 17:54:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:00:56] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 16:00:56] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 16:00:56] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 16:00:56] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 16:00:56] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 16:00:57] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:29:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:07] [WARN] [router] Route action file not found: 'www\controllers\modules\module_a.prg' in route 'module_a'
+[2026-11-09 16:30:07] [ERROR] [worker_http] Handler error [/module_a]: File not found in route 'module_a' (EvalAction)
+[2026-11-09 16:30:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:37] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:30:57] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:31:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:31:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:31:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 16:31:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 18:19:37] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 18:19:37] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 18:19:37] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 18:19:37] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 18:19:37] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 18:19:38] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 18:19:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/tweb_prueba]
+[2026-11-09 18:19:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 18:20:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 18:23:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 19:11:26] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:11:26] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:11:26] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:11:26] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:11:26] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:11:26] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 19:11:38] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 19:12:37] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 19:12:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+fig] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:12:27] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:12:27] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:12:27] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:12:27] [ERROR] [server] Cannot bind: EADDRINUSE
+[2026-11-09 19:12:27] [ERROR] [server] Failed to bind port 8080
+[2026-11-09 19:18:39] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:18:39] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:18:39] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:18:39] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:18:39] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-09 19:18:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-09 19:18:47] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-09 19:18:48] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:08:07] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:08:07] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:08:07] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:08:07] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:08:07] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:08:08] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 15:08:13] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:08:16] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:11:42] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:13:56] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:21:56] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:21:58] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:22:22] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:22:23] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (line 11)
+[2026-11-10 15:34:39] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:34:39] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:34:39] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:34:39] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:34:39] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:34:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 15:34:44] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:34:46] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:38:16] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:38:16] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:38:16] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:38:16] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:38:16] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:38:16] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 15:38:21] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:38:22] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:44:41] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:48:15] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:48:19] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:48:54] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:48:54] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:48:54] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:48:54] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:48:54] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 15:48:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 15:48:59] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:49:01] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 15:54:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 15:56:55] [ERROR] [worker_http] Handler error [/prueba_tweb]: File not found: \prueba_tweb_view.html ()
+[2026-11-10 15:57:31] [ERROR] [worker_http] Handler error [/prueba_tweb]: @PRG opened at line 2 was never closed (missing @ENDPRG) (line 2)
+[2026-11-10 15:58:18] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-10 16:01:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-10 16:01:24] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-10 16:21:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 16:23:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 16:23:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-10 16:27:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 16:29:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 18:27:19] [ERROR] [worker_http] Handler error [/prueba_tweb]: Can't open #include file 'tweb.ch' (F0029)
+[2026-11-10 18:27:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:32:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 18:32:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:36:49] [ERROR] [worker_http] Handler error [/prueba_tweb]: File not found: \prueba_tweb_view.html ()
+[2026-11-10 18:36:49] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:37:12] [ERROR] [worker_http] Handler error [/prueba_tweb]: Unknown or unregistered function symbol (UINLINEPRG)
+[2026-11-10 18:37:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:37:55] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 18:37:55] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:38:17] [ERROR] [worker_http] Handler error [/prueba_tweb]: Syntax error "syntax error at 'WEB'" (line 15)
+[2026-11-10 18:38:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:39:42] [ERROR] [worker_http] Handler error [/prueba_tweb]: Unknown or unregistered function symbol (UINLINEPRG)
+[2026-11-10 18:39:42] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:41:44] [ERROR] [worker_http] Handler error [/prueba_tweb]: Unknown or unregistered function symbol (UINLINEPRG)
+[2026-11-10 18:41:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:42:23] [ERROR] [worker_http] Handler error [/prueba_tweb]: Unknown or unregistered function symbol (UINLINEPRG)
+[2026-11-10 18:42:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:44:36] [ERROR] [worker_http] Handler error [/prueba_tweb]: Unknown or unregistered function symbol (UINLINEPRG)
+[2026-11-10 18:44:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-10 18:46:17] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:46:17] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:46:17] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:46:17] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:46:17] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:46:18] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 18:59:41] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:59:41] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:59:41] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:59:41] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:59:41] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-10 18:59:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 19:01:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-10 19:05:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-10 19:05:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/moment/moment.js]
+[2026-11-10 19:05:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.js]
+[2026-11-10 19:05:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-11-11 15:32:44] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 15:32:44] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 15:32:44] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 15:32:44] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 15:32:44] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 15:32:44] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-11 15:32:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 15:32:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/moment/moment.js]
+[2026-11-11 15:32:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.js]
+[2026-11-11 15:32:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-11-11 15:32:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-11 15:34:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 15:34:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.js]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/moment/moment.js]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 15:34:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-11 16:09:31] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-11 16:09:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 16:09:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/moment/moment.js]
+[2026-11-11 16:09:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.js]
+[2026-11-11 16:09:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-11-11 16:09:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-11 16:09:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 16:09:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.js]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/moment/moment.js]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/uhttpd2/uhttpd2.css]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:19:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/files/images/ut_ico.png]
+[2026-11-11 16:27:06] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:27:06] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:27:06] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:27:06] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:27:06] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:27:07] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-11 16:27:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:29:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:32:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:32:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:33:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:36:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-11 16:41:08] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:41:08] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:41:08] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:41:08] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:41:08] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 16:41:09] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-11 17:19:22] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 17:19:22] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 17:19:22] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 17:19:22] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 17:19:22] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-11 17:19:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 15:44:49] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:44:49] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:44:49] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:44:49] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:44:49] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:44:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 15:44:58] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 15:46:50] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 15:49:39] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:49:39] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:49:39] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:49:39] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:49:39] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 15:49:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 15:49:50] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 15:55:28] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 15:59:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 15:59:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 15:59:39] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 15:59:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 16:07:32] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 16:07:33] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue 'String' (line 62)
+[2026-11-13 16:11:19] [ERROR] [worker_http] Handler error [/producto/listar]: Syntax error "syntax error at 'PRODUCTOMODEL'" (E0030)
+[2026-11-13 16:52:26] [ERROR] [worker_http] Handler error [/producto/listar]: Syntax error "syntax error at 'PRODUCTOMODEL'" (E0030)
+[2026-11-13 16:53:16] [ERROR] [worker_http] Handler error [/producto/guardar]: Syntax error "syntax error at 'PRODUCTOMODEL'" (E0030)
+[2026-11-13 16:53:19] [ERROR] [worker_http] Handler error [/producto/guardar]: Syntax error "syntax error at 'PRODUCTOMODEL'" (E0030)
+[2026-11-13 16:53:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:01:25] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:01:25] [ERROR] [worker_http] Handler error [/producto/listar]: Unknown or unregistered function symbol (CREATEOBJECT)
+[2026-11-13 17:01:38] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:01:38] [ERROR] [worker_http] Handler error [/producto/listar]: Unknown or unregistered function symbol (CREATEOBJECT)
+[2026-11-13 17:10:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:10:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/api]
+[2026-11-13 17:10:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:10:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/api]
+[2026-11-13 17:16:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:16:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/api]
+[2026-11-13 17:30:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:30:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/api]
+[2026-11-13 17:32:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:32:08] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/api]
+[2026-11-13 17:33:17] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-13 17:33:17] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-13 17:33:17] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-13 17:33:17] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-13 17:33:17] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-13 17:33:17] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:33:17] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:33:17] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:33:17] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:33:17] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:33:18] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 17:33:25] [ERROR] [worker_http] Handler error [/producto/api]: Unknown or unregistered function symbol (CREATEOBJECT)
+[2026-11-13 17:33:37] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:36:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:36:06] [ERROR] [worker_http] Handler error [/producto/api]: Unknown or unregistered function symbol (CREATEOBJECT)
+[2026-11-13 17:45:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:45:30] [ERROR] [worker_http] Handler error [/producto/api]: Can't open #include file 'c:/HIX_MiApp/www/models/db_conn.prg' (F0029)
+[2026-11-13 17:47:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:47:06] [ERROR] [worker_http] Handler error [/producto/api]: Unknown or unregistered function symbol (WIN_OLECREATEOBJECT)
+[2026-11-13 17:50:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-13 17:50:31] [ERROR] [worker_http] Handler error [/producto/api]: Unknown or unregistered function symbol (WIN_OLECREATEOBJECT)
+[2026-11-13 17:52:53] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-13 17:52:53] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-13 17:52:53] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-13 17:52:53] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-13 17:52:53] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-13 17:52:53] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:52:53] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:52:53] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:52:53] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:52:53] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-13 17:52:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-13 17:58:00] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-11-16 14:31:27] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-16 14:31:27] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-16 14:31:27] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-16 14:31:27] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-16 14:31:27] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-16 14:31:27] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:31:27] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:31:27] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:31:27] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:31:27] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:31:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 14:40:52] [ERROR] [worker_http] Handler error [/login]: Invalid lvalue 'String' (line 46)
+[2026-11-16 14:42:50] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-16 14:42:50] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-16 14:42:50] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-16 14:42:50] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-16 14:42:50] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-16 14:42:50] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:42:50] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:42:50] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:42:50] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:42:50] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 14:42:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 14:42:50] [ERROR] [worker_http] Handler error [/login]: Invalid lvalue 'String' (line 46)
+[2026-11-16 14:46:09] [ERROR] [worker_http] Handler error [/login]: Invalid lvalue 'String' (line 46)
+[2026-11-16 14:52:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/forgot-password]
+[2026-11-16 14:52:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 14:52:23] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/register]
+[2026-11-16 14:52:23] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 14:57:59] [ERROR] [worker_http] Handler error [/login]: Syntax error "syntax error at 'FORM'" (line 19)
+[2026-11-16 20:11:22] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UCSRF)
+[2026-11-16 20:11:54] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-16 20:11:54] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-16 20:11:54] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-16 20:11:54] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-16 20:11:54] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-16 20:11:54] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:11:54] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:11:54] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:11:54] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:11:54] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:11:55] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UCSRF)
+[2026-11-16 20:11:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 20:16:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-16 20:20:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-16 20:24:02] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-16 20:24:02] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-16 20:24:02] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-16 20:24:02] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-16 20:24:02] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-16 20:24:02] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:24:02] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:24:02] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:24:02] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:24:02] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-16 20:24:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-16 20:26:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-16 20:34:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:43:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:45:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:46:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:47:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:50:25] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:50:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 14:50:40] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:50:55] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:50:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 14:50:55] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:57:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 14:58:59] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:01:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:02:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:02:15] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:02:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:02:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:12:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:12:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 15:12:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:12:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 15:12:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:12:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 15:14:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:14:35] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 15:14:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:14:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 15:17:09] [ERROR] [worker_http] Handler error [/login]: Directive '@CSRF' not allowed inside @PRG (line 17, @PRG opened at line 2) (line 17)
+[2026-11-17 15:17:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:18:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:18:56] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 15:20:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:16:57] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-17 18:16:57] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-17 18:16:57] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-17 18:16:57] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-17 18:16:57] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-17 18:16:57] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:16:57] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:16:57] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:16:57] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:16:57] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:16:57] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:17:18] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:24:04] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-17 18:24:04] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-17 18:24:04] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-17 18:24:04] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-17 18:24:04] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-17 18:24:04] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:24:04] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:24:04] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:24:04] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:24:04] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:24:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:24:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:24:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:33:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:33:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:37:42] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:37:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:37:58] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:37:58] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:38:45] [WARN] [router] Ruta reemplazada: producto.index
+[2026-11-17 18:38:45] [WARN] [router] Ruta reemplazada: producto.api
+[2026-11-17 18:38:45] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (2):
+[2026-11-17 18:38:45] [WARN] [router]   DUPLICADO: 'producto.index' (/producto) en web.json
+[2026-11-17 18:38:45] [WARN] [router]   DUPLICADO: 'producto.api' (/producto/api) en web.json
+[2026-11-17 18:38:45] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:38:45] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:38:45] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:38:45] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:38:45] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-17 18:38:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:38:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:39:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:39:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:39:35] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:53:24] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:53:24] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-17 18:53:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-17 18:53:37] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:30:04] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:30:04] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:30:15] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:30:15] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:35:20] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-18 14:35:20] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-18 14:35:20] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-18 14:35:20] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-18 14:35:20] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-18 14:35:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:35:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:35:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:35:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:35:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:35:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:35:59] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:36:00] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:36:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:36:48] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:36:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-18 14:36:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:37:39] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:37:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:37:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-18 14:38:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 16:49:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 16:49:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 16:49:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 16:49:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 16:49:39] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:00:45] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-19 17:00:45] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-19 17:00:45] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-19 17:00:45] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-19 17:00:45] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-19 17:00:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:00:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:00:56] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:02:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:02:58] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:03:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:03:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:03:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:03:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:51:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:51:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:51:20] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:51:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:53:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:53:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:53:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:53:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:54:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:54:02] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:55:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:55:11] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:55:16] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:55:16] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:57:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:57:07] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 17:57:14] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 17:57:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:00:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:00:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:00:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:08:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/customer]
+[2026-11-19 18:08:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:08:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:08:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/customer_show]
+[2026-11-19 18:08:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:08:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:08:59] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/sales]
+[2026-11-19 18:08:59] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:08:59] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:09:43] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:09:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:09:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:09:57] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:10:47] [WARN] [router] Route action file not found: 'www\controllers\modules\module_a.prg' in route 'module_a'
+[2026-11-19 18:10:47] [ERROR] [worker_http] Handler error [/module_a]: File not found in route 'module_a' (EvalAction)
+[2026-11-19 18:10:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:10:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:10:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:10:52] [WARN] [router] Route action file not found: 'www\controllers\modules\module_b.prg' in route 'module_b'
+[2026-11-19 18:10:52] [ERROR] [worker_http] Handler error [/module_b]: File not found in route 'module_b' (EvalAction)
+[2026-11-19 18:10:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:11:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:11:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:25] [WARN] [router] Route action file not found: 'www\controllers\modules\module_c.prg' in route 'module_c'
+[2026-11-19 18:11:25] [ERROR] [worker_http] Handler error [/module_c]: File not found in route 'module_c' (EvalAction)
+[2026-11-19 18:11:25] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:11:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:11:35] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:11:36] [WARN] [router] Route action file not found: 'www\controllers\modules\module_a.prg' in route 'module_a'
+[2026-11-19 18:11:36] [ERROR] [worker_http] Handler error [/module_a]: File not found in route 'module_a' (EvalAction)
+[2026-11-19 18:11:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:12:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-19 18:12:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-19 18:12:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-24 14:35:50] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:35:50] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:35:50] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:35:50] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:35:50] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:35:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:35:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:36:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:36:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:38:29] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:38:29] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:38:29] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:38:29] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:38:29] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:38:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:38:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:38:37] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:41:41] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:41:41] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:41:41] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:41:41] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:41:41] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:41:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:41:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:41:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-24 14:42:05] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-24 14:42:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:53:01] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:53:01] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:53:01] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:53:01] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:53:01] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:53:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:53:02] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:53:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-24 14:53:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-24 14:53:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:57:07] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:57:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:57:46] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:57:46] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:57:46] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:57:46] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:57:46] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 14:57:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:57:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:57:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:59:17] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIE)
+[2026-11-24 14:59:21] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIE)
+[2026-11-24 14:59:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 14:59:27] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIE)
+[2026-11-24 15:00:30] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIE)
+[2026-11-24 15:02:02] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIES)
+[2026-11-24 15:02:03] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIES)
+[2026-11-24 15:02:03] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIES)
+[2026-11-24 15:02:04] [ERROR] [worker_http] Handler error [/login]: Unknown or unregistered function symbol (UGETCOOKIES)
+[2026-11-24 15:04:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:04:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:04:57] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:05:12] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 15:05:12] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 15:05:12] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 15:05:12] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 15:05:12] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-24 15:05:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:05:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:05:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:09:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:09:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:10:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:10:35] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:10:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:10:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:10:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:11:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:11:09] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:11:19] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:12:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:12:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:16:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:16:13] [ERROR] [worker_http] Handler error [/auth]: Message not found (THIXVALIDATOR:SETMESSAGES)
+[2026-11-24 15:18:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:18:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:18:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:21:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:21:58] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:31:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:32:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:32:14] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:35:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:36:00] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:39:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:39:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:39:38] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:39:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:40:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:40:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:42:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:42:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 15:42:34] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-24 16:36:20] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 15:21:11] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 15:21:11] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 15:21:11] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 15:21:11] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 15:21:11] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 15:21:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 15:21:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 16:36:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 16:58:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 16:58:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 16:59:14] [ERROR] [worker_http] Handler error [/auth]: Unknown or unregistered function symbol (UWRITELOG)
+[2026-11-25 17:05:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:05:49] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:05:55] [ERROR] [worker_http] Handler error [/auth]: Unknown or unregistered function symbol (UWRITELOG)
+[2026-11-25 17:06:24] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:06:24] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:10:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:10:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:10:28] [ERROR] [worker_http] Handler error [/auth]: Unknown or unregistered function symbol (ULOG)
+[2026-11-25 17:26:35] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:26:37] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:27:16] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 17:27:17] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:15:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:15:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:16:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:16:19] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:16:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:16:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:16:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:16:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:17:08] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:17:08] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:19:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:19:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:19:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:19:52] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:21:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:21:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:21:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:31:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:31:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:31:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-25 18:31:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:32:41] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:32:41] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:32:41] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:32:41] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:32:41] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:32:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:32:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:32:51] [ERROR] [worker_http] Handler error [/menu]: File not found: \sys\menu_tweb.html ()
+[2026-11-25 18:33:33] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:33:33] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:33:33] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:33:33] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:33:33] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 18:33:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:33:34] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 18:33:42] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'NAVBAR'" (line 21)
+[2026-11-25 19:15:21] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:15:28] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-25 19:18:24] [WARN] [router] Ruta reemplazada: sys.menu
+[2026-11-25 19:18:24] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (1):
+[2026-11-25 19:18:24] [WARN] [router]   DUPLICADO: 'sys.menu' (/menu) en web.json
+[2026-11-25 19:18:24] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:18:24] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:18:24] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:18:24] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:18:24] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:18:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:18:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:18:34] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-25 19:22:32] [WARN] [router] Ruta reemplazada: sys.menu
+[2026-11-25 19:22:32] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (1):
+[2026-11-25 19:22:32] [WARN] [router]   DUPLICADO: 'sys.menu' (/menu) en web.json
+[2026-11-25 19:22:32] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:22:32] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:22:32] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:22:32] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:22:32] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-25 19:22:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:22:33] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:22:43] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-25 19:23:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:23:34] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-25 19:25:45] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-25 19:25:50] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:16:04] [WARN] [router] Ruta reemplazada: sys.menu
+[2026-11-26 14:16:04] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (1):
+[2026-11-26 14:16:04] [WARN] [router]   DUPLICADO: 'sys.menu' (/menu) en web.json
+[2026-11-26 14:16:04] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:16:04] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:16:04] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:16:04] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:16:04] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:16:04] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:16:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:16:14] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:18:04] [WARN] [router] Ruta reemplazada: sys.menu
+[2026-11-26 14:18:04] [WARN] [router] HIX_LoadRoutes: Rutas duplicadas redefinidas (1):
+[2026-11-26 14:18:04] [WARN] [router]   DUPLICADO: 'sys.menu' (/menu) en web.json
+[2026-11-26 14:18:04] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:18:04] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:18:04] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:18:04] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:18:04] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:18:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:18:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:18:15] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:24:52] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:24:52] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:24:52] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:24:52] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:24:52] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-11-26 14:24:53] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:24:53] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:25:01] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:30:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:30:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:30:34] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:34:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:35:08] [ERROR] [worker_http] Handler error [/menu]: Bound error (array access)
+[2026-11-26 14:37:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:37:51] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:41:31] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-11-26 14:53:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 14:53:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 15:03:42] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-11-26 15:03:46] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-11-26 15:13:05] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 15:20:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:26:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:39:11] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:39:24] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:39:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:39:26] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 15:39:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:39:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 15:39:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:40:53] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 15:42:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:10:22] [ERROR] [worker_http] Handler error [/menu]: Syntax error ':=' (line 76)
+[2026-11-26 16:10:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:17:11] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:17:48] [ERROR] [worker_http] Handler error [/logout]: Message not found (THIXSESSIONPROXY:DELETE)
+[2026-11-26 16:17:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:20:54] [ERROR] [worker_http] Handler error [/logout]: Message not found (THIXSESSIONPROXY:END)
+[2026-11-26 16:20:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:21:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:21:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:21:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:21:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:21:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:21:27] [ERROR] [worker_http] Handler error [/logout]: Message not found (THIXSESSIONPROXY:END)
+[2026-11-26 16:21:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:49:36] [ERROR] [worker_http] Handler error [/logout]: Message not found (THIXSESSIONPROXY:END)
+[2026-11-26 16:49:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:49:39] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:49:42] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:49:47] [ERROR] [worker_http] Handler error [/logout]: Message not found (THIXSESSIONPROXY:END)
+[2026-11-26 16:49:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:37] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:43] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:52:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:48] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:52:58] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:52:58] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:53:04] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 16:53:04] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 16:53:13] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 17:17:08] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 17:17:56] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 17:17:56] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 17:37:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 17:37:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 17:37:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:14:17] [ERROR] [worker_http] Handler error [/menu]: LOCAL declaration follows executable statement (line 27)
+[2026-11-26 18:14:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:14:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:14:36] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:14:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:14:36] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:15:01] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:20:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:20:51] [ERROR] [worker_http] Handler error [/menu]: LOCAL declaration follows executable statement (line 27)
+[2026-11-26 18:21:00] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:23:29] [ERROR] [worker_http] Handler error [/menu]: Argument error (HB_HHASKEY)
+[2026-11-26 18:23:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:23:35] [ERROR] [worker_http] Handler error [/menu]: Argument error (HB_HHASKEY)
+[2026-11-26 18:23:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:26:07] [ERROR] [worker_http] Handler error [/menu]: Argument error (HB_HHASKEY)
+[2026-11-26 18:26:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:26:09] [ERROR] [worker_http] Handler error [/menu]: Argument error (HB_HHASKEY)
+[2026-11-26 18:26:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:26:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:26:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:26:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:26:19] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:26:27] [ERROR] [worker_http] Handler error [/menu]: Argument error (HB_HHASKEY)
+[2026-11-26 18:26:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:28:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:31:27] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 18:39:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 18:39:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:45:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:45:06] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 19:45:12] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:47:41] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'SIDEBAR'" (line 41)
+[2026-11-26 19:47:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:51:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:51:42] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:55:05] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:59:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:59:16] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:59:24] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 19:59:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-26 19:59:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:05:15] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:05:33] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:07:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:07:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:07:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:07:56] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:08:00] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:08:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:08:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:08:11] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:09:16] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:09:20] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:10:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:10:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:19:01] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:19:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:19:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:19:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:21:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:22:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:22:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:27:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:27:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:28:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-11-26 20:29:10] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-30 19:00:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-11-30 19:01:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-01 17:13:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]

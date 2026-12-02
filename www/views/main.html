@@ -1,0 +1,51 @@
+@args cName = '', hUser = {=>}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIX Enterprise</title>
+  <link rel="stylesheet" href="/public/css/main.css">
+</head>
+<body>
+  <div class="app-shell">
+    @view 'common/sidebar.html'
+
+    <div class="content-panel">
+      @view 'common/navbar.html'
+
+      <main class="page-content dashboard-page">
+    <section class="page-header">
+      <h1>Bienvenido, {{ cName }}</h1>
+      <p>Seleccione una opción del menú para comenzar.</p>
+    </section>
+    <section class="card">
+      <h2>Dashboard</h2>
+      <p>Esta será la zona donde iremos agregando los módulos de la aplicación.</p>
+    </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const sidebar = document.getElementById('sidebar');
+      const overlay = document.getElementById('sidebarOverlay');
+      const open = () => { sidebar.classList.add('open'); overlay.classList.add('active'); };
+      const close = () => { sidebar.classList.remove('open'); overlay.classList.remove('active'); };
+      document.getElementById('sidebarToggle').addEventListener('click', open);
+      document.getElementById('sidebarClose').addEventListener('click', close);
+      overlay.addEventListener('click', close);
+
+      const night = document.getElementById('nightMode');
+      const toggle = document.getElementById('nightToggle');
+      if (localStorage.getItem('hix-night-mode') === '1') { document.body.classList.add('night'); toggle.classList.add('on'); }
+      night.addEventListener('click', () => {
+        const active = document.body.classList.toggle('night');
+        toggle.classList.toggle('on', active);
+        localStorage.setItem('hix-night-mode', active ? '1' : '0');
+      });
+    })();
+  </script>
+</body>
+</html>

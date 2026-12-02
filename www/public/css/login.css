@@ -1,0 +1,189 @@
+/* ============================================================
+   login.css  --  Cashiar-style login page
+   Project  : Hix_new3
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #e8e8e8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Login Card ---------- */
+.login-wrapper {
+  width: 100%;
+  max-width: 420px;
+  padding: 16px;
+}
+
+.login-card {
+  background: #f4f4f4;
+  border-radius: 12px;
+  padding: 48px 40px 44px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+/* ---------- Logo / Brand ---------- */
+.login-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 36px;
+  gap: 10px;
+}
+
+.login-logo .brand-icon {
+  width: 56px;
+  height: 56px;
+  background: #1a1a2e;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-logo .brand-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+.login-logo .brand-name {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  letter-spacing: -0.5px;
+}
+
+/* ---------- Form Controls ---------- */
+.form-group {
+  margin-bottom: 14px;
+  position: relative;
+}
+
+.form-control {
+  width: 100%;
+  padding: 13px 44px 13px 16px;
+  font-size: 0.925rem;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  background: #fff;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control::placeholder {
+  color: #aaa;
+}
+
+.form-control:focus {
+  border-color: #7c5cbf;
+  box-shadow: 0 0 0 3px rgba(124, 92, 191, 0.12);
+}
+
+.form-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #bbb;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+.form-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------- Forgot Password ---------- */
+.forgot-link {
+  display: block;
+  text-align: left;
+  margin: 6px 0 20px;
+  font-size: 0.85rem;
+  color: #7c5cbf;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.forgot-link:hover {
+  color: #5a3d9e;
+  text-decoration: underline;
+}
+
+/* ---------- Submit Button ---------- */
+.btn-login {
+  width: 100%;
+  padding: 14px;
+  background: #7c5cbf;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+  margin-bottom: 24px;
+}
+
+.btn-login:hover {
+  background: #6a4aad;
+  box-shadow: 0 4px 16px rgba(124, 92, 191, 0.35);
+}
+
+.btn-login:active {
+  transform: scale(0.985);
+}
+
+/* ---------- Register Link ---------- */
+.register-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #888;
+}
+
+.register-text a {
+  color: #7c5cbf;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.register-text a:hover {
+  color: #5a3d9e;
+  text-decoration: underline;
+}
+
+/* ---------- Error Alert ---------- */
+.alert-error {
+  background: #ffeaea;
+  border: 1px solid #f5c6c6;
+  color: #c0392b;
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 0.875rem;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
