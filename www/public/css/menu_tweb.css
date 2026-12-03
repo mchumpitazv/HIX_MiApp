@@ -1,0 +1,141 @@
+/* ==========================================================================
+   PLANTILLA VISUAL DEL MENÚ DUAL (ARCHIVO TERMINADO - NO REQUIERE EDICIÓN)
+   ========================================================================== */
+
+/* 1. CONFIGURACIÓN GENERAL DE LA PANTALLA
+   Quita bordes blancos alrededor de la ventana y evita barras horizontales */
+html, body {
+   margin: 0 !important;
+   padding: 0 !important;
+   background: #f4f6fb;
+   overflow-x: hidden;
+}
+
+/* 2. BARRA SUPERIOR (CASHIAR Y NOMBRE DE USUARIO)
+   Pinta la cabecera de blanco y elimina márgenes inferiores */
+#nav_main {
+   background: #ffffff !important;
+   border-bottom: 1px solid #dee2e6;
+   margin-bottom: 0 !important;
+}
+
+#nav_main .navbar-brand {
+   color: #191B40 !important;
+   font-weight: bold;
+}
+
+/* Elimina márgenes y rellenos que TWeb agrega por defecto alrededor del formulario */
+body > div.container,
+body > div.container-fluid,
+#nav_main + div,
+#frm_menu,
+#fila_principal {
+   margin: 0 !important;
+   padding: 0 !important;
+   max-width: 100% !important;
+}
+
+/* Estira las columnas laterales desde arriba hasta el final de la pantalla */
+#fila_principal {
+   align-items: stretch !important;
+   min-height: calc(100vh - 56px) !important;
+}
+
+/* 3. COLUMNA 1: BARRA OSCURA IZQUIERDA (HOME, MÓDULOS, SALIR)
+   Fija un ancho de 92px y color azul marino oscuro */
+.col-rail {
+   flex: 0 0 92px !important;
+   width: 92px !important;
+   max-width: 92px !important;
+   background: #191B40;
+   min-height: calc(100vh - 56px);
+}
+
+/* Estilo de los botones principales con icono */
+.btn-rail {
+   background: transparent;
+   color: #ffffff;
+   border: 0;
+   border-radius: 0;
+   text-align: center !important;
+   font-size: 12px;
+}
+
+.btn-rail:hover,
+.btn-rail:focus {
+   color: #ffffff;
+   box-shadow: none !important;
+}
+
+/* Botón izquierdo seleccionado (se pinta de lavanda con texto oscuro) */
+.btn-rail.activo {
+   background: #C6CEFF;
+   color: #191B40 !important;
+   font-weight: bold;
+}
+
+/* 4. COLUMNA 2: BARRA LAVANDA (DASHBOARD, CLIENTES, PRODUCTOS)
+   Fija un ancho de 200px para los submenús */
+.col-sub {
+   flex: 0 0 200px !important;
+   width: 200px !important;
+   max-width: 200px !important;
+   background: #C6CEFF;
+   min-height: calc(100vh - 56px);
+}
+
+/* Quita espacios extra entre los botones de las barras laterales */
+.col-rail .form-group,
+.col-sub .form-group {
+   margin-bottom: 0 !important;
+   padding: 0 !important;
+}
+
+/* Estilo de cada opción del submenú */
+.btn-sub {
+   background: transparent;
+   color: #191B40;
+   border: 0;
+   text-align: left !important;
+}
+
+.btn-sub:hover {
+   background: rgba(25, 27, 64, 0.12);
+   color: #191B40;
+}
+
+/* Opción del submenú seleccionada (se pinta de azul marino con texto blanco) */
+.btn-sub.activo {
+   background: #191B40;
+   color: #ffffff !important;
+   font-weight: bold;
+}
+
+/* 5. COLUMNA 3: ÁREA DERECHA DE TRABAJO (FORMULARIOS Y TABLAS)
+   Calcula el espacio libre exacto (pantalla menos 92px y 200px = 292px)
+   para que ninguna pantalla se recorte a la derecha */
+.col-area {
+   flex: 0 0 calc(100vw - 292px) !important;
+   width: calc(100vw - 292px) !important;
+   max-width: calc(100vw - 292px) !important;
+   min-width: 0 !important;
+}
+
+/* 6. MODO CELULAR (PANTALLAS ANGOSTAS MENORES A 768px)
+   Apila las 3 secciones una debajo de otra ocupando el 100% del ancho */
+@media (max-width: 768px) {
+   #fila_principal {
+      flex-wrap: wrap !important;
+      min-height: auto !important;
+   }
+   .col-rail, .col-sub, .col-area {
+      flex: 0 0 100% !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      min-height: auto !important;
+   }
+   /* Quita el espacio superior del botón Salir en móvil */
+   #frm_menu-rail_salir {
+      margin-top: 0 !important;
+   }
+}

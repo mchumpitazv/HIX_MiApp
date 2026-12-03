@@ -2,61 +2,24 @@
 @prg
 #include "c:/HIX_MiApp/include/tweb.ch"
 
-   LOCAL oWeb, oForm, oBrw, oCol
-   LOCAL hOptions, aEvents
+   LOCAL oWeb, oForm, oBrw, oCol, hOptions
+   LOCAL cUrlApi  := URoute( "producto.api" )
+   LOCAL cUrlNew  := URoute( "producto.new" )
+   LOCAL cUrlEdit := URoute( "producto.edit" )
 
    DEFINE WEB oWeb TITLE cTitulo TABLES
 
       oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
 
-      DEFINE FORM oForm ID 'frm_producto' API '/producto/api' OF oWeb
+      DEFINE FORM oForm ID 'frm_producto' API ( cUrlApi ) OF oWeb
 
-         HTML oForm
-            <div class="container-fluid px-1 px-md-3 mt-2">
-               <div class="card shadow-sm">
-                  <div class="card-header bg-primary text-white d-flex flex-wrap justify-content-between align-items-center py-2">
-                     <h6 class="mb-0"><i class="fa fa-box mr-2"></i> <$ cTitulo $></h6>
-                     <span class="badge badge-light text-primary mt-1 mt-sm-0">Catálogo SQL Server</span>
-                  </div>
-                  <div class="card-body p-2 p-md-3">
-         ENDTEXT
+         INIT FORM oForm CLASS 'container-fluid pt-2'
 
-         INIT FORM oForm
-
-            ROW oForm
-               COL oForm CLASS 'col-12 col-sm-4 col-md-2'
-                  GET ID 'codigo' VALUE '' LABEL 'Código' PLACEHOLDER 'Ej: A' ;
-                      GRID 12 CLASS 'text-uppercase font-weight-bold text-center' ;
-                      PROP 'maxlength="1"' OF oForm
-               ENDCOL oForm
-
-               COL oForm CLASS 'col-12 col-sm-8 col-md-5'
-                  GET ID 'producto' VALUE '' LABEL 'Descripción del Producto' PLACEHOLDER 'Nombre del producto...' ;
-                      GRID 12 PROP 'maxlength="30"' OF oForm
-               ENDCOL oForm
-
-               COL oForm CLASS 'col-6 col-md-2'
-                  GET ID 'cargo_base' VALUE '0.00' LABEL 'Cargo Base' TYPE 'number' ALIGN 'right' ;
-                      GRID 12 PROP 'step="0.01"' OF oForm
-               ENDCOL oForm
-
-               COL oForm CLASS 'col-6 col-md-3'
-                  GET ID 'proceso' VALUE '' LABEL 'Proceso' PLACEHOLDER 'Ej: PROC01' ;
-                      GRID 12 PROP 'maxlength="8"' OF oForm
-               ENDCOL oForm
-            ENDROW oForm
-
-            ROW oForm CLASS 'mt-2 mb-3'
-               COL oForm GRID 12 CLASS 'd-flex flex-wrap'
+            ROW oForm CLASS 'mb-3'
+               COL oForm GRID 12
                   DEFINE BUTTON GROUP OF oForm
-                     BUTTON GROUP ID 'btn_nuevo' LABEL ' Nuevo' ICON '<i class="fa fa-file"></i>' ;
-                            CLASS 'btn btn-outline-secondary mr-2 mb-1' ACTION 'NuevoProducto()' OF oForm
-
-                     BUTTON GROUP ID 'btn_guardar' LABEL ' Guardar' ICON '<i class="fa fa-save"></i>' ;
-                            CLASS 'btn btn-primary mr-2 mb-1' ACTION 'GuardarProducto()' OF oForm
-
-                     BUTTON GROUP ID 'btn_eliminar' LABEL ' Eliminar' ICON '<i class="fa fa-trash"></i>' ;
-                            CLASS 'btn btn-danger mb-1' ACTION 'EliminarProducto()' OF oForm
+                     BUTTON GROUP ID 'btn_nuevo' LABEL ' Nuevo Producto' ICON '<i class="fa fa-plus"></i>' ;
+                            CLASS 'btn btn-primary' ACTION 'NuevoProducto()' OF oForm
                   ENDGROUP OF oForm
                ENDCOL oForm
             ENDROW oForm
@@ -64,30 +27,31 @@
             ROW oForm
                COL oForm GRID 12
                   hOptions := { ;
-                     'height'      => '360px', ;
-                     'layout'      => 'fitDataFill', ;
+                     'height'      => '430px', ;
+                     'layout'      => 'fitColumns', ;
                      'selectable'  => 1, ;
                      'placeholder' => 'No hay productos registrados' ;
                   }
-                  aEvents := {}
 
-                  DEFINE BROWSE oBrw ID 'grid_productos' OPTIONS hOptions EVENTS aEvents OF oForm
+                  DEFINE BROWSE oBrw ID 'grid_productos' OPTIONS hOptions OF oForm
                      COL oCol TO oBrw CONFIG { 'title' => 'Código',     'field' => 'CODIGO',     'width' => 90,  'hozAlign' => 'center' }
-                     COL oCol TO oBrw CONFIG { 'title' => 'Producto',   'field' => 'PRODUCTO',   'minWidth' => 220 }
-                     COL oCol TO oBrw CONFIG { 'title' => 'Cargo Base', 'field' => 'CARGO_BASE', 'width' => 130, 'hozAlign' => 'right', 'formatter' => 'money', 'formatterParams' => { 'precision' => 2 } }
-                     COL oCol TO oBrw CONFIG { 'title' => 'Proceso',    'field' => 'PROCESO',    'width' => 120, 'hozAlign' => 'center' }
+                     COL oCol TO oBrw CONFIG { 'title' => 'Producto',   'field' => 'PRODUCTO',   'minWidth' => 180 }
+                     COL oCol TO oBrw CONFIG { 'title' => 'Cargo Base', 'field' => 'CARGO_BASE', 'width' => 120, 'hozAlign' => 'right', 'formatter' => 'money', 'formatterParams' => { 'precision' => 2 } }
+                     COL oCol TO oBrw CONFIG { 'title' => 'Proceso',    'field' => 'PROCESO',    'width' => 110, 'hozAlign' => 'center' }
                   INIT BROWSE oBrw
                ENDCOL oForm
-            ENDROW oForm
-
+            ENDROW oForm 
+            
+            SAY ID 'rutas_nav' ;
+                VALUE ( '<span data-new="' + cUrlNew + '" data-edit="' + cUrlEdit + '"></span>' ) ;
+                CLASS 'd-none' GRID 12 OF oForm
+                
          ENDFORM oForm
 
-         HTML oForm
-                  </div>
-               </div>
-            </div>
-            <script src="/public/js/producto.js"></script>
+         HTML oWeb            
+            <script src="/public/js/producto.js?v=11"></script>
          ENDTEXT
+         
 
    INIT WEB oWeb RETURN
 @endprg

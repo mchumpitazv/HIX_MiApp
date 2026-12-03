@@ -806,3 +806,123 @@ Description: Syntax error "syntax error at 'SIDEBAR'"
 Operation  : line 41
 File       : www\controllers\menu_tweb.prg:0
 
+=== Error #18 — 02/12/26 15:08:01 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'ONAV'"
+Operation  : line 75
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #19 — 02/12/26 15:36:15 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at '/public/css/menu_tweb.css'"
+Operation  : line 33
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #20 — 02/12/26 15:42:37 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'FORM'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 03/12/26 11:16:58 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Invalid lvalue '()'
+Operation  : line 28
+File       : www\controllers\producto.prg:0
+
+=== Error #2 — 03/12/26 11:31:00 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 39
+File       : www\controllers\producto.prg:0
+
+=== Error #3 — 03/12/26 11:50:56 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'ID'"
+Operation  : line 27
+File       : www\controllers\producto.prg:0
+
+=== Error #4 — 03/12/26 13:37:28 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Macro not allowed inside @PRG (line 49, @PRG opened at line 2)
+Operation  : line 49
+File       : www\controllers\producto.prg:0
+
+=== Error #5 — 03/12/26 14:14:35 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Macro not allowed inside @PRG (line 49, @PRG opened at line 2)
+Operation  : line 49
+File       : www\controllers\producto.prg:0
+
+=== Error #6 — 03/12/26 14:54:19 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Macro not allowed inside @PRG (line 49, @PRG opened at line 2)
+Operation  : line 49
+File       : www\controllers\producto.prg:0
+
+=== Error #7 — 03/12/26 15:49:56 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Macro not allowed inside @PRG (line 49, @PRG opened at line 2)
+Operation  : line 49
+File       : www\controllers\producto.prg:0
+
+=== Error #1 — 03/12/26 15:58:54 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UPATHINFO
+File       : www\controllers\producto_form.prg:0
+
+=== Error #2 — 03/12/26 16:03:27 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : UROUTENAME
+File       : www\controllers\producto_form.prg:0
+
+=== Error #3 — 03/12/26 16:11:51 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : PRODUCTOMODEL
+File       : www\controllers\producto_form.prg:0
+
+=== Error #4 — 03/12/26 16:13:00 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : PRODUCTO_MODEL
+File       : www\controllers\producto_form.prg:0
+
+=== Error #5 — 03/12/26 16:17:23 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : PRODUCTO_MODEL
+File       : www\controllers\producto_form.prg:0
+

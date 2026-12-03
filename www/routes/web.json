@@ -110,10 +110,31 @@
     "action": "controllers/prueba_tweb.prg",
     "method": "GET"
   },
-  {
+    {
     "name": "producto.index",
     "url": "/producto",
     "action": "controllers/producto.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "producto.new",
+    "url": "/producto/new",
+    "action": "controllers/producto_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "producto.edit",
+    "url": "/producto/edit",
+    "action": "controllers/producto_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "producto.view",
+    "url": "/producto/view",
+    "action": "controllers/producto_form.prg",
     "method": "GET",
     "middleware": "MyAppAuth"
   },
@@ -124,4 +145,5 @@
     "method": "POST",
     "middleware": "MyAppAuth"
   }
+
 ]

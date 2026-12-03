@@ -1,166 +1,79 @@
-function MostrarAlerta( cMensaje, lError ) {
+function Alerta( cMsg, lError, fnOk ) {
    if ( typeof bootbox !== 'undefined' ) {
-      var cTitulo = lError
-         ? '<span class="text-danger"><i class="fa fa-exclamation-triangle mr-1"></i> Atención</span>'
-         : '<span class="text-primary"><i class="fa fa-info-circle mr-1"></i> Información</span>';
-
       bootbox.alert({
-         title:    cTitulo,
-         message:  cMensaje,
-         backdrop: true
+         title:    lError ? 'Atención' : 'Información',
+         message:  cMsg,
+         callback: fnOk || null
       });
    } else {
-      alert( cMensaje.replace( /<[^>]*>?/gm, '' ) );
+      alert( cMsg.replace( /<[^>]*>?/gm, '' ) );
+      if ( fnOk ) fnOk();
    }
 }
 
-function ConfirmarAccion( cMensaje, fnAceptar ) {
-   if ( typeof bootbox !== 'undefined' ) {
-      bootbox.confirm({
-         title:   '<span class="text-danger"><i class="fa fa-trash mr-1"></i> Confirmar eliminación</span>',
-         message: cMensaje,
-         buttons: {
-            confirm: { label: '<i class="fa fa-check"></i> Sí, eliminar', className: 'btn-danger' },
-            cancel:  { label: '<i class="fa fa-times"></i> Cancelar',    className: 'btn-secondary' }
-         },
-         callback: function( result ) {
-            if ( result && typeof fnAceptar === 'function' ) {
-               fnAceptar();
-            }
-         }
-      });
-   } else if ( confirm( cMensaje.replace( /<[^>]*>?/gm, '' ) ) ) {
-      if ( typeof fnAceptar === 'function' ) {
-         fnAceptar();
-      }
-   }
-}
-
-function GetGridProductos() {
-   var oTable = Tabulator.findTable( '#frm_producto-grid_productos' );
-   if ( Array.isArray( oTable ) ) {
-      return oTable.length > 0 ? oTable[ 0 ] : null;
-   }
-   return oTable || null;
-}
-
-function ProductoApi( cAccion, oDatos, fnOk ) {
-   var cUrlApi  = $( '#frm_producto' ).data( 'api' ) || '/producto/api';
-   var oPayload = Object.assign( { accion: cAccion }, oDatos || {} );
-
-   $.post( cUrlApi, oPayload, function( res ) {
-      if ( typeof fnOk === 'function' ) {
-         fnOk( res );
-      }
-   }, 'json' ).fail( function( xhr ) {
-      console.error( 'Error API [' + cAccion + ']:', xhr.responseText );
-      MostrarAlerta( 'Error en el servidor al ejecutar: <b>' + cAccion + '</b>', true );
-   });
-}
-
-$( document ).ready( function() {
-   CargarProductos();
-
-   var oGrid = GetGridProductos();
-   if ( oGrid ) {
-      oGrid.on( 'rowClick', function( e, row ) {
-         SeleccionarFila( e, row );
-      });
-   }
-});
-
-function CargarProductos() {
-   ProductoApi( 'listar', {}, function( data ) {
-      if ( data && data.error_sql ) {
-         MostrarAlerta( 'Error SQL Server: ' + data.error_sql, true );
-         return;
-      }
-
-      var oGrid = GetGridProductos();
-      if ( oGrid ) {
-         oGrid.setData( data );
-      }
-   });
-}
-
-function SeleccionarFila( e, row ) {
-   var data = row.getData();
-
-   $( '#frm_producto-codigo' ).val( data.CODIGO ).prop( 'readonly', true );
-   $( '#frm_producto-producto' ).val( data.PRODUCTO );
-   $( '#frm_producto-cargo_base' ).val( data.CARGO_BASE );
-   $( '#frm_producto-proceso' ).val( data.PROCESO );
+function LlamarApi( cAccion, oDatos, fnOk ) {
+   var cUrl = $( '#frm_producto' ).data( 'api' ) || $( '#frm_producto_edit' ).data( 'api' ) || '/producto/api';
+   $.post( cUrl, Object.assign( { accion: cAccion }, oDatos ), fnOk, 'json' )
+    .fail( function( xhr ) {
+       Alerta( 'Error de comunicación con el servidor (' + xhr.status + ').', true );
+    });
 }
 
 function NuevoProducto() {
-   $( '#frm_producto-codigo' ).val( '' ).prop( 'readonly', false ).focus();
-   $( '#frm_producto-producto' ).val( '' );
-   $( '#frm_producto-cargo_base' ).val( '0.00' );
-   $( '#frm_producto-proceso' ).val( '' );
-
-   var oGrid = GetGridProductos();
-   if ( oGrid ) {
-      oGrid.deselectRow();
-   }
+   var cUrl = $( '#frm_producto-rutas_nav span' ).data( 'new' );
+   console.log('ruta js=>',cUrl)
+   if ( cUrl ) window.location.href = cUrl;
 }
 
+function Volver() {
+   var cUrl = $( '#frm_producto_edit-rutas_nav span' ).data( 'index' );
+   if ( cUrl ) window.location.href = cUrl;
+}
+
+$( document ).ready( function() {
+   var oGrid = Tabulator.findTable( '#frm_producto-grid_productos' );
+   if ( Array.isArray( oGrid ) ) oGrid = oGrid[ 0 ];
+   if ( !oGrid ) return;
+
+   LlamarApi( 'listar', {}, function( data ) {
+      if ( data && data.error_sql ) return Alerta( data.error_sql, true );
+      oGrid.setData( data );
+   });
+
+   oGrid.on( 'rowClick', function( e, row ) {
+      var cUrlEdit = $( '#frm_producto-rutas_nav span' ).data( 'edit' );
+      if ( cUrlEdit ) {
+         window.location.href = cUrlEdit + '?codigo=' + encodeURIComponent( row.getData().CODIGO );
+      }
+   });
+
+});
+
 function GuardarProducto() {
-   var cCodigo    = $( '#frm_producto-codigo' ).val().trim().toUpperCase();
-   var cProducto  = $( '#frm_producto-producto' ).val().trim();
-   var nCargoBase = parseFloat( $( '#frm_producto-cargo_base' ).val() ) || 0;
-   var cProceso   = $( '#frm_producto-proceso' ).val().trim();
-
-   if ( cCodigo === '' ) {
-      MostrarAlerta( 'Debes ingresar el <b>Código</b> del producto (1 carácter).', true );
-      $( '#frm_producto-codigo' ).focus();
-      return;
-   }
-
-   if ( cProducto === '' ) {
-      MostrarAlerta( 'Debes ingresar la <b>descripción</b> del producto.', true );
-      $( '#frm_producto-producto' ).focus();
-      return;
-   }
-
    var oDatos = {
-      CODIGO:     cCodigo,
-      PRODUCTO:   cProducto,
-      CARGO_BASE: nCargoBase,
-      PROCESO:    cProceso
+      CODIGO:     $( '#frm_producto_edit-codigo' ).val().trim().toUpperCase(),
+      PRODUCTO:   $( '#frm_producto_edit-producto' ).val().trim(),
+      CARGO_BASE: parseFloat( $( '#frm_producto_edit-cargo_base' ).val() ) || 0,
+      PROCESO:    $( '#frm_producto_edit-proceso' ).val().trim()
    };
 
-   ProductoApi( 'guardar', oDatos, function( res ) {
-      if ( res.ok ) {
-         MostrarAlerta( res.mensaje, false );
-         NuevoProducto();
-         CargarProductos();
-      } else {
-         MostrarAlerta( res.mensaje, true );
-      }
+   if ( !oDatos.CODIGO )   return Alerta( 'Ingrese el Código.', true );
+   if ( !oDatos.PRODUCTO ) return Alerta( 'Ingrese la descripción del producto.', true );
+
+   LlamarApi( 'guardar', oDatos, function( res ) {
+      Alerta( res.mensaje, !res.ok, res.ok ? Volver : null );
    });
 }
 
 function EliminarProducto() {
-   var cCodigo   = $( '#frm_producto-codigo' ).val().trim();
-   var cProducto = $( '#frm_producto-producto' ).val().trim();
+   var cCodigo = $( '#frm_producto_edit-codigo' ).val().trim();
+   if ( !cCodigo ) return;
 
-   if ( cCodigo === '' ) {
-      MostrarAlerta( 'Selecciona un producto de la grilla para eliminar.', true );
-      return;
-   }
-
-   ConfirmarAccion(
-      '¿Estás seguro de eliminar el producto <b>' + cCodigo + ' - ' + cProducto + '</b>?',
-      function() {
-         ProductoApi( 'eliminar', { CODIGO: cCodigo }, function( res ) {
-            if ( res.ok ) {
-               MostrarAlerta( res.mensaje, false );
-               NuevoProducto();
-               CargarProductos();
-            } else {
-               MostrarAlerta( res.mensaje, true );
-            }
+   bootbox.confirm( '¿Eliminar el producto <b>' + cCodigo + '</b>?', function( ok ) {
+      if ( ok ) {
+         LlamarApi( 'eliminar', { CODIGO: cCodigo }, function( res ) {
+            Alerta( res.mensaje, !res.ok, res.ok ? Volver : null );
          });
       }
-   );
+   });
 }

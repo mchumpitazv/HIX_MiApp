@@ -948,3 +948,303 @@ fig] SECURITY: key 'jwt' uses a published default — replace it in config.json 
 [2026-11-30 19:00:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
 [2026-11-30 19:01:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
 [2026-12-01 17:13:40] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-02 15:07:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-02 15:08:01] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'ONAV'" (line 75)
+[2026-12-02 15:36:15] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at '/public/css/menu_tweb.css'" (line 33)
+[2026-12-02 15:42:37] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'FORM'" (line 40)
+[2026-12-02 16:02:28] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-02 16:02:28] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-02 16:02:28] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-02 16:02:28] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-02 16:02:28] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-02 16:02:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-02 16:02:29] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-02 16:06:11] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-02 16:17:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:20:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:21:37] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:25:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:27:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:29:00] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:29:14] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:31:11] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:31:13] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:31:15] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:31:38] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:32:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:41:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:41:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-02 16:44:30] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:16:44] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:16:44] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 11:16:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:16:58] [ERROR] [worker_http] Handler error [/producto]: Invalid lvalue '()' (line 28)
+[2026-12-03 11:21:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:21:35] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:21:42] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/edit]
+[2026-12-03 11:21:48] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:21:54] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-12-03 11:25:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:25:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/new]
+[2026-12-03 11:30:58] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:31:00] [ERROR] [worker_http] Handler error [/producto]: Syntax error "syntax error at 'OFORM'" (line 39)
+[2026-12-03 11:39:09] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:39:12] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:39:12] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:39:18] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:39:18] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:43:22] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:22] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-12-03 11:43:29] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:29] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:31] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:31] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:31] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:31] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:32] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:32] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:33] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:33] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:33] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:33] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:34] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:43:34] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:43:38] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/api]
+[2026-12-03 11:48:20] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:48:23] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:23] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:24] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/undefined]
+[2026-12-03 11:48:36] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:48:39] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:39] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:42] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:42] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:43] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:43] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:44] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:44] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:47] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:47] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:48] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:48] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:49] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:48:49] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:48:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/undefined]
+[2026-12-03 11:50:52] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:50:56] [ERROR] [worker_http] Handler error [/producto]: Syntax error "syntax error at 'ID'" (line 27)
+[2026-12-03 11:52:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:52:30] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:52:30] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:52:31] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:52:31] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:52:32] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:52:32] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:52:35] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:52:35] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:52:37] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:52:37] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 11:57:59] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 11:58:03] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 11:58:03] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 12:02:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 12:02:35] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 12:02:35] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 12:02:43] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 12:02:45] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 12:02:45] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 12:05:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 12:05:51] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 12:05:51] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:37:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:37:18] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 13:37:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:37:28] [ERROR] [worker_http] Handler error [/producto]: Macro not allowed inside @PRG (line 49, @PRG opened at line 2) (line 49)
+[2026-12-03 13:41:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:41:24] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:24] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:41:24] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:24] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:41:28] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:28] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:41:28] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:28] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:41:29] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:29] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:41:29] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:41:29] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:42:16] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:42:19] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:42:19] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:42:19] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:42:19] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:42:21] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:42:21] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:42:21] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:42:21] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:29] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:43:33] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:33] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:33] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:33] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:36] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:36] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:36] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:36] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:37] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:37] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:37] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:37] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:38] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:38] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:43:38] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:43:38] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:44:21] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:44:27] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:44:27] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:44:27] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:44:27] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:08] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:55:14] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:14] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:14] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:14] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:40] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:40] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:40] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:40] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:42] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:42] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:55:42] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:55:42] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:57:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 13:57:38] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:57:38] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 13:57:38] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 13:57:38] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:02:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 14:02:49] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 14:02:49] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:02:49] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 14:02:49] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:06:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 14:06:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:06:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 14:06:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 14:14:35] [ERROR] [worker_http] Handler error [/producto]: Macro not allowed inside @PRG (line 49, @PRG opened at line 2) (line 49)
+[2026-12-03 14:54:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 14:54:03] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 14:54:14] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 14:54:19] [ERROR] [worker_http] Handler error [/producto]: Macro not allowed inside @PRG (line 49, @PRG opened at line 2) (line 49)
+[2026-12-03 14:55:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 14:55:54] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 14:55:54] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 14:55:54] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:47:38] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:47:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:47:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:47:41] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:47:41] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:48:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:48:34] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:48:34] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:48:34] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:48:34] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:49:53] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:49:56] [ERROR] [worker_http] Handler error [/producto]: Macro not allowed inside @PRG (line 49, @PRG opened at line 2) (line 49)
+[2026-12-03 15:55:48] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:55:48] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 15:55:58] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:56:03] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:56:03] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:56:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:56:57] [WARN] [router] URoute: ruta 'producto.new' no encontrada
+[2026-12-03 15:56:57] [WARN] [router] URoute: ruta 'producto.edit' no encontrada
+[2026-12-03 15:58:21] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 15:58:21] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 15:58:21] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 15:58:21] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 15:58:21] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 15:58:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 15:58:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 15:58:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 15:58:54] [ERROR] [worker_http] Handler error [/producto/new]: Unknown or unregistered function symbol (UPATHINFO)
+[2026-12-03 16:03:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:03:27] [ERROR] [worker_http] Handler error [/producto/new]: Unknown or unregistered function symbol (UROUTENAME)
+[2026-12-03 16:11:46] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:11:51] [ERROR] [worker_http] Handler error [/producto/new]: Unknown or unregistered function symbol (PRODUCTOMODEL)
+[2026-12-03 16:12:56] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:13:00] [ERROR] [worker_http] Handler error [/producto/new]: Unknown or unregistered function symbol (PRODUCTO_MODEL)
+[2026-12-03 16:17:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:17:23] [ERROR] [worker_http] Handler error [/producto/new]: Unknown or unregistered function symbol (PRODUCTO_MODEL)
+[2026-12-03 16:18:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:21:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:21:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:21:34] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:21:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:24:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:28:33] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 16:28:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:29:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:29:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]

@@ -1,0 +1,79 @@
+@args cTitulo = '', hReg = NIL, cModo = 'new'
+@prg
+#include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm
+   LOCAL lSoloLectura := ( cModo == "view" )
+   LOCAL cPropCodigo  := If( cModo == "new", 'maxlength="1"', 'maxlength="1" readonly' )
+   LOCAL cPropCampo   := If( lSoloLectura, 'readonly', '' )
+   LOCAL cUrlApi      := URoute( "producto.api" )
+   LOCAL cUrlIndex    := URoute( "producto.index" )
+
+   DEFINE WEB oWeb TITLE cTitulo
+
+      oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+      DEFINE FORM oForm ID 'frm_producto_edit' API ( cUrlApi ) OF oWeb
+
+         INIT FORM oForm CLASS 'container-fluid pt-3'
+
+            // Encabezado del formulario
+            ROW oForm CLASS 'mb-2'
+               COL oForm GRID 12
+                  SAY VALUE '<h5 class="text-primary border-bottom pb-2"><i class="fa fa-box-open mr-2"></i>' + cTitulo + '</h5>' GRID 12 OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+            // Campos del producto
+            ROW oForm
+               GET ID 'codigo' VALUE ( hReg[ "CODIGO" ] ) LABEL 'Código (1 carácter)' ;
+                   GRID 12 CLASS 'text-uppercase font-weight-bold' ;
+                   PROP ( cPropCodigo ) OF oForm
+            ENDROW oForm
+
+            ROW oForm
+               GET ID 'producto' VALUE ( hReg[ "PRODUCTO" ] ) LABEL 'Descripción del Producto' ;
+                   GRID 12 PROP ( 'maxlength="30" ' + cPropCampo ) OF oForm
+            ENDROW oForm
+
+            ROW oForm
+               GET ID 'cargo_base' VALUE ( hb_ntos( hReg[ "CARGO_BASE" ] ) ) LABEL 'Cargo Base' TYPE 'number' ALIGN 'right' ;
+                   GRID 6 PROP ( 'step="0.01" ' + cPropCampo ) OF oForm
+
+               GET ID 'proceso' VALUE ( hReg[ "PROCESO" ] ) LABEL 'Proceso' ;
+                   GRID 6 PROP ( 'maxlength="8" ' + cPropCampo ) OF oForm
+            ENDROW oForm
+
+            // Botones controlados desde Harbour según el modo (new / edit / view)
+            ROW oForm CLASS 'mt-4 pt-3 border-top'
+               COL oForm GRID 12
+                  DEFINE BUTTON GROUP OF oForm
+                    BUTTON GROUP ID 'btn_volver' LABEL ' Volver al Listado' ICON '<i class="fa fa-arrow-left"></i>' ;
+                         CLASS 'btn btn-secondary mr-2' ACTION 'Volver()' OF oForm
+
+                     IF cModo == "edit"
+                        BUTTON GROUP ID 'btn_eliminar' LABEL ' Eliminar' ICON '<i class="fa fa-trash"></i>' ;
+                               CLASS 'btn btn-danger mr-2' ACTION 'EliminarProducto()' OF oForm
+                     ENDIF
+
+                     IF !lSoloLectura
+                        BUTTON GROUP ID 'btn_guardar' LABEL ' Guardar Cambios' ICON '<i class="fa fa-save"></i>' ;
+                               CLASS 'btn btn-primary' ACTION 'GuardarProducto()' OF oForm
+                     ENDIF
+                  ENDGROUP OF oForm
+               ENDCOL oForm
+            ENDROW oForm
+
+            SAY ID 'rutas_nav' ;
+                VALUE ( '<span data-index="' + cUrlIndex + '"></span>' ) ;
+                CLASS 'd-none' GRID 12 OF oForm
+
+         ENDFORM oForm
+
+          HTML oWeb            
+            <script src="/public/js/producto.js?v=12"></script>
+         ENDTEXT
+
+   INIT WEB oWeb RETURN
+@endprg
+
