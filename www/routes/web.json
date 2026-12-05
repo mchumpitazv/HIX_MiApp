@@ -84,33 +84,34 @@
     "middleware": "MyAppAuth"
   },
   {
-    "name": "module_a",
-    "url": "/module_a",
-    "action": "controllers/modules/module_a.prg",
+    "name": "customer.contrato",
+    "url": "/customer_contrato",
+    "action": "controllers/modules/customer.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },    
+  {
+    "name": "customer.ajustes",
+    "url": "/customer_ajustes",
+    "action": "controllers/modules/customer.prg",
     "method": "GET",
     "middleware": "MyAppAuth"
   },
   {
-    "name": "module_b",
-    "url": "/module_b",
-    "action": "controllers/modules/module_b.prg",
+    "name": "pedidos.index",
+    "url": "/pedidos_index",
+    "action": "controllers/pedidos.prg",
     "method": "GET",
     "middleware": "MyAppAuth"
   },
   {
-    "name": "module_c",
-    "url": "/module_c",
-    "action": "controllers/modules/module_c.prg",
+    "name": "reclamos.index",
+    "url": "/reclamos_index",
+    "action": "controllers/reclamos.prg",
     "method": "GET",
     "middleware": "MyAppAuth"
   },
   {
-    "name": "prueba.tweb",
-    "url": "/prueba_tweb",
-    "action": "controllers/prueba_tweb.prg",
-    "method": "GET"
-  },
-    {
     "name": "producto.index",
     "url": "/producto",
     "action": "controllers/producto.prg",
@@ -144,6 +145,40 @@
     "action": "controllers/producto_api.prg",
     "method": "POST",
     "middleware": "MyAppAuth"
+  },
+  {
+    "name": "duns.index",
+    "url": "/duns",
+    "action": "controllers/duns.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "duns.secciones",
+    "url": "/duns_secciones",
+    "action": "controllers/duns_secciones.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "duns.edit",
+    "url": "/duns_edit",
+    "action": "controllers/duns_form.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "duns.api",
+    "url": "/duns_api",
+    "action": "controllers/duns_api.prg",
+    "method": "POST",
+    "middleware": "MyAppAuth"
+  },
+  {
+    "name": "duns.reporte",
+    "url": "/duns_reporte",
+    "action": "controllers/duns_reporte.prg",
+    "method": "GET",
+    "middleware": "MyAppAuth"
   }
-
 ]

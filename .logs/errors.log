@@ -926,3 +926,339 @@ Description: Unknown or unregistered function symbol
 Operation  : PRODUCTO_MODEL
 File       : www\controllers\producto_form.prg:0
 
+=== Error #1 — 03/12/26 18:48:38 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Macro not allowed inside @PRG (line 89, @PRG opened at line 2)
+Operation  : line 89
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #2 — 03/12/26 18:49:52 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #3 — 03/12/26 18:50:36 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #4 — 03/12/26 18:50:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #5 — 03/12/26 18:52:33 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #6 — 03/12/26 18:54:04 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #7 — 03/12/26 18:55:17 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #8 — 03/12/26 18:56:05 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #9 — 03/12/26 18:56:20 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #10 — 03/12/26 18:56:38 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #11 — 03/12/26 18:58:26 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #12 — 03/12/26 18:58:28 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 43
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #13 — 03/12/26 19:01:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #14 — 03/12/26 19:01:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #15 — 03/12/26 19:03:02 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #16 — 03/12/26 19:03:04 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #17 — 03/12/26 19:05:05 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #18 — 03/12/26 19:05:07 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #19 — 03/12/26 19:05:18 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #20 — 03/12/26 19:07:49 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'LABEL'"
+Operation  : line 40
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 04/12/26 15:29:27 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'CUSUARIO'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #2 — 04/12/26 15:30:20 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 24
+File       : www\controllers\duns.prg:0
+
+=== Error #3 — 04/12/26 15:36:04 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 24
+File       : www\controllers\duns.prg:0
+
+=== Error #4 — 04/12/26 15:38:46 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 27
+File       : www\controllers\duns.prg:0
+
+=== Error #5 — 04/12/26 15:41:29 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 27
+File       : www\controllers\duns.prg:0
+
+=== Error #1 — 04/12/26 16:08:10 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: File not found: \duns.html
+Operation  : 
+File       : www\controllers\duns.prg:0
+
+=== Error #2 — 04/12/26 16:10:20 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 32
+File       : www\controllers\duns_secciones.prg:0
+
+=== Error #3 — 04/12/26 16:31:21 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'CTIPO'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #4 — 04/12/26 16:32:17 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'CTIPO'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #5 — 04/12/26 16:45:35 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'NPAGE'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #6 — 04/12/26 16:45:57 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'NPAGE'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #7 — 04/12/26 16:46:14 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at 'NPAGE'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #8 — 04/12/26 16:48:55 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : DUNS_SECCIONES
+File       : www\controllers\duns_api.prg:0
+
+=== Error #9 — 04/12/26 16:50:47 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Unknown or unregistered function symbol
+Operation  : DUNS_SECCIONES
+File       : www\controllers\duns_api.prg:0
+
+=== Error #10 — 04/12/26 17:13:29 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 32
+File       : www\controllers\duns_secciones.prg:0
+
+=== Error #11 — 04/12/26 17:15:42 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Syntax error "syntax error at 'OFORM'"
+Operation  : line 32
+File       : www\controllers\duns_secciones.prg:0
+
+=== Error #1 — 04/12/26 17:38:47 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at ')'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #2 — 04/12/26 17:39:32 ===
+Subsystem  : Compile
+SubCode    : 0
+Severity   : 2
+Description: Syntax error "syntax error at ')'"
+Operation  : E0030
+File       : c:/HIX_MiApp/www/models/duns_model.prg:0
+
+=== Error #3 — 04/12/26 19:34:46 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #4 — 04/12/26 19:44:19 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #1 — 04/12/26 19:44:56 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+
+=== Error #2 — 04/12/26 19:45:37 ===
+Subsystem  : _HixRunHrb
+SubCode    : 500
+Severity   : 2
+Description: Argument error
+Operation  : array access
+File       : www\controllers\menu_tweb.prg:0
+

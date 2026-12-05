@@ -1,87 +1,88 @@
 @args cNombre = 'Usuario', cSubtitulo = 'Perfil', hPermisos = NIL
 @prg
-#include "c:/HIX_MiApp/include/tweb.ch"
+   #include "c:/HIX_MiApp/include/tweb.ch"
 
    LOCAL oWeb, oNav, oForm, hItem, cClave, lPermitido, cAction
 
    LOCAL aModulos := { ;
       { "titulo" => "Clientes",    "ruta" => URoute( "customer.search" ), "clave" => "customers" }, ;
+      { "titulo" => "Contratos",   "ruta" => URoute( "customer.contrato" ),"clave" => "contratos" }, ;
+      { "titulo" => "Ajustes",     "ruta" => URoute( "customer.ajustes" ),"clave" => "Ajustes" }, ;
       { "titulo" => "Productos",   "ruta" => URoute( "producto.index" ),  "clave" => "producto"  }, ;
-      { "titulo" => "Proveedores", "ruta" => URoute( "module_c" ),        "clave" => "purchases" }, ;
-      { "titulo" => "Ventas",      "ruta" => URoute( "module_a" ),        "clave" => "sales"     }, ;
-      { "titulo" => "Reportes",    "ruta" => URoute( "module_b" ),        "clave" => "reports"   }  ;
+      { "titulo" => "Pedidos",     "ruta" => URoute( "pedidos.index" ),  "clave" => "pedidos"  }, ;
+      { "titulo" => "Reclamos",    "ruta" => URoute( "reclamos.index" ),  "clave" => "reclamos"  } ;      
    }
+
+   LOCAL aInformes := { ;
+      { "titulo" => "Edición", "ruta" => URoute( "duns.index" ),   "clave" => "duns"             }, ;
+      { "titulo" => "Reporte", "ruta" => URoute( "duns.reporte" ), "clave" => "informes" } ;
+   }   
 
    IF ValType( hPermisos ) != "H"
       hPermisos := { => }
    ENDIF
 
    DEFINE WEB oWeb TITLE 'Cashiar - Menú Principal'
+   oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
 
-      oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+   HTML oWeb
+      <link rel="stylesheet" href="/public/css/menu_tweb.css?v=1">
+   ENDTEXT
 
-      HTML oWeb
-         <link rel="stylesheet" href="/public/css/menu_tweb.css?v=6">
-      ENDTEXT
+   NAV oNav ID 'nav_main' TITLE 'Cashiar' OF oWeb
+      NAVBAR NAVITEM LABEL ( ' ' + cNombre + ' (' + cSubtitulo + ')' ) CLASS 'ml-auto text-dark' OF oNav
 
-      // Cabecera superior blanca
-      NAV oNav ID 'nav_main' TITLE 'Cashiar' OF oWeb
-         NAVBAR NAVITEM LABEL ( '<i class="fa fa-user-circle mr-1"></i> ' + cNombre + ' (' + cSubtitulo + ')' ) CLASS 'ml-auto text-dark' OF oNav
+   DEFINE FORM oForm ID 'frm_menu' API '/menu' OF oWeb
+   INIT FORM oForm CLASS 'container-fluid p-0 m-0'
 
-      // Formulario principal sin márgenes
-      DEFINE FORM oForm ID 'frm_menu' API '/menu' OF oWeb
+      ROW oForm ID 'fila_principal' CLASS 'no-gutters m-0 flex-nowrap'
 
-         INIT FORM oForm CLASS 'container-fluid p-0 m-0'
+         // COLUMNA 1: Barra oscura izquierda
+         COL oForm CLASS 'col-rail p-0'
+            BUTTON ID 'rail_home'     LABEL 'Home'     GRID 12 ICON '<i class="fas fa-home fa-lg d-block mb-1"></i>'         CLASS 'btn btn-block btn-rail activo py-3 px-1' ACTION "SeleccionarGrupo('home')"     OF oForm
+            BUTTON ID 'rail_modulos'  LABEL 'Módulos'  GRID 12 ICON '<i class="fas fa-th-large fa-lg d-block mb-1"></i>'     CLASS 'btn btn-block btn-rail py-3 px-1'        ACTION "SeleccionarGrupo('modulos')"  OF oForm
+            BUTTON ID 'rail_informes' LABEL 'Informes' GRID 12 ICON '<i class="fas fa-file-alt fa-lg d-block mb-1"></i>'     CLASS 'btn btn-block btn-rail py-3 px-1'        ACTION "SeleccionarGrupo('informes')" OF oForm
+            BUTTON ID 'rail_salir'    LABEL 'Salir'    GRID 12 ICON '<i class="fas fa-sign-out-alt fa-lg d-block mb-1"></i>' CLASS 'btn btn-block btn-rail py-3 px-1 mt-4'   ACTION "CerrarSesion()"             OF oForm
+         ENDCOL oForm
 
-            ROW oForm ID 'fila_principal' CLASS 'no-gutters m-0 flex-nowrap'
+         // COLUMNA 2: Submenú lavanda
+         COL oForm CLASS 'col-sub p-2'
+            BUTTON ID 'sub_dashboard' LABEL 'Dashboard' GRID 12 CLASS 'btn btn-block btn-sub activo mb-1' ACTION "MostrarDashboard(this)" OF oForm
 
-               // COLUMNA 1: Barra oscura izquierda (92px)
-               COL oForm CLASS 'col-rail p-0'
-                  BUTTON ID 'rail_home' LABEL '<br>Home' ICON '<i class="fa fa-home fa-lg"></i>' ;
-                         GRID 12 CLASS 'btn btn-block btn-rail activo py-3 px-1' ACTION "SeleccionarGrupo('home')" OF oForm
+            FOR EACH hItem IN aModulos
+               cClave     := hItem[ "clave" ]
+               lPermitido := hb_HHasKey( hPermisos, cClave ) .AND. !Empty( hPermisos[ cClave ] )
+               IF lPermitido
+                  cAction := "IrModulo('" + hItem[ "ruta" ] + "', '" + hItem[ "titulo" ] + "', this)"
+                  BUTTON ID ( 'sub_' + cClave ) LABEL ( hItem[ "titulo" ] ) GRID 12 CLASS 'btn btn-block btn-sub d-none mb-1 grupo-modulo' ACTION ( cAction ) OF oForm
+               ENDIF
+            NEXT
 
-                  BUTTON ID 'rail_modulos' LABEL '<br>Módulos' ICON '<i class="fa fa-th-large fa-lg"></i>' ;
-                         GRID 12 CLASS 'btn btn-block btn-rail py-3 px-1' ACTION "SeleccionarGrupo('modulos')" OF oForm
+            FOR EACH hItem IN aInformes
+               cClave     := hItem[ "clave" ]
+               lPermitido := hb_HHasKey( hPermisos, cClave ) .AND. !Empty( hPermisos[ cClave ] )
+               IF lPermitido
+                  cAction := "IrModulo('" + hItem[ "ruta" ] + "', '" + hItem[ "titulo" ] + "', this)"
+                  BUTTON ID ( 'sub_' + cClave ) LABEL ( hItem[ "titulo" ] ) GRID 12 CLASS 'btn btn-block btn-sub d-none mb-1 grupo-informes' ACTION ( cAction ) OF oForm
+               ENDIF
+            NEXT
+         ENDCOL oForm
 
-                  BUTTON ID 'rail_salir' LABEL '<br>Salir' ICON '<i class="fa fa-sign-out-alt fa-lg"></i>' ;
-                         GRID 12 CLASS 'btn btn-block btn-rail py-3 px-1 mt-4' ACTION "CerrarSesion('" + URoute( "sys.logout" ) + "')" OF oForm
-               ENDCOL oForm
+         // COLUMNA 3: Área derecha de contenido
+         COL oForm GRID 9 CLASS 'col-area p-3'
+            SAY ID 'zona_contenido' ;
+                VALUE '<div class="bg-white p-4 rounded shadow-sm border w-100"><h4>Bienvenido, ' + cNombre + '</h4><p class="text-muted mb-0">Seleccione <b>Módulos</b> o <b>Informes</b> a la izquierda para ver las opciones disponibles.</p></div>' ;
+                GRID 12 CLASS 'p-0' OF oForm
+         ENDCOL oForm
 
-               // COLUMNA 2: Submenú lavanda (200px)
-               COL oForm CLASS 'col-sub p-2'
-                  BUTTON ID 'sub_dashboard' LABEL 'Dashboard' ;
-                         GRID 12 CLASS 'btn btn-block btn-sub activo mb-1' ACTION "MostrarDashboard(this)" OF oForm
+      ENDROW oForm
+   ENDFORM oForm
 
-                  FOR EACH hItem IN aModulos
-                     cClave     := hItem[ "clave" ]
-                     lPermitido := hb_HHasKey( hPermisos, cClave ) .AND. !Empty( hPermisos[ cClave ] )
+   HTML oWeb
+      <script src="/public/js/menu_tweb.js?v=2"></script>
+   ENDTEXT
 
-                     IF lPermitido
-                        cAction := "IrModulo('" + hItem[ "ruta" ] + "', '" + hItem[ "titulo" ] + "', this)"
-                        BUTTON ID ( 'sub_' + cClave ) LABEL ( hItem[ "titulo" ] ) ;
-                               GRID 12 CLASS 'btn btn-block btn-sub d-none mb-1 grupo-modulo' ACTION ( cAction ) OF oForm
-                     ENDIF
-                  NEXT
-               ENDCOL oForm
-
-               // COLUMNA 3: Área derecha de contenido (Un solo control SAY)
-               COL oForm GRID 9 CLASS 'col-area p-3'
-
-                  SAY ID 'zona_contenido' ;
-                      VALUE '<div class="bg-white p-4 rounded shadow-sm border w-100"><h4>Bienvenido, ' + cNombre + '</h4><p class="text-muted mb-0">Seleccione <b>Módulos</b> a la izquierda para ver las opciones disponibles.</p></div>' ;
-                      GRID 12 CLASS 'p-0' OF oForm
-
-               ENDCOL oForm
-
-            ENDROW oForm
-
-         ENDFORM oForm
-
-         HTML oWeb            
-            <script src="/public/js/menu_tweb.js?v=9"></script>
-         ENDTEXT
-
-
-   INIT WEB oWeb RETURN
+   INIT WEB oWeb
+RETURN
 @endprg
 

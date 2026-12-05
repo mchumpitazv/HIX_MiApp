@@ -1,0 +1,92 @@
+@args cTitulo = 'Edición de Sección', cDuns = '', cRuc = '', cSeccion = '', aCampos = {}, aListas = {}
+@prg
+   #include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm, nI, nL, hCampo, cIdCtrl, cLabel, cProp, hOpciones
+   LOCAL cUrlApi       := URoute( "duns.api" )
+   LOCAL cUrlSecciones := URoute( "duns.secciones" )
+
+   DEFINE WEB oWeb TITLE cTitulo
+   oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+   DEFINE FORM oForm ID 'frm_duns_edit' API ( cUrlApi ) OF oWeb
+   INIT FORM oForm CLASS 'container-fluid pt-3'
+
+      ROW oForm CLASS 'mb-2'
+         COL oForm GRID 12
+            SAY VALUE ( '<h5>' + cTitulo + ' — DUNS: ' + cDuns + '</h5>' ) GRID 12 OF oForm
+         ENDCOL oForm
+      ENDROW oForm
+
+      ROW oForm
+         FOR nI := 1 TO Len( aCampos )
+            hCampo  := aCampos[ nI ]
+            cIdCtrl := 'campo_' + hCampo[ 'CAMPO' ]
+            cLabel  := hCampo[ 'DESC' ]
+            cProp   := 'data-campo="' + hCampo[ 'CAMPO' ] + '"'
+
+            DO CASE
+               CASE hCampo[ 'TIPO' ] == 'C'
+                  IF hCampo[ 'LONG' ] >= 60
+                     GET MEMO ID ( cIdCtrl ) VALUE ( hCampo[ 'VALOR' ] ) LABEL ( cLabel ) ;
+                              GRID 6 ROWS 2 CLASS 'campo-duns' OF oForm
+                  ELSE
+                     GET ID ( cIdCtrl ) VALUE ( hCampo[ 'VALOR' ] ) LABEL ( cLabel ) ;
+                         GRID 6 CLASS 'campo-duns' PROP ( cProp ) OF oForm
+                  ENDIF
+
+               CASE hCampo[ 'TIPO' ] == 'N'
+                  GET ID ( cIdCtrl ) VALUE ( hCampo[ 'VALOR' ] ) LABEL ( cLabel ) TYPE 'number' ALIGN 'right' ;
+                      GRID 6 CLASS 'campo-duns' PROP ( cProp ) OF oForm
+
+               CASE hCampo[ 'TIPO' ] == 'D'
+                  GET ID ( cIdCtrl ) VALUE ( hCampo[ 'VALOR' ] ) LABEL ( cLabel ) TYPE 'date' ;
+                      GRID 6 CLASS 'campo-duns' PROP ( cProp ) OF oForm
+
+               CASE hCampo[ 'TIPO' ] == 'T'
+                  cHtmlSel := '<div class="col-6 form-group">' + ;
+                              '<label class="tweb_label" for="frm_duns_edit-' + cIdCtrl + '">' + cLabel + '</label>' + ;
+                              '<select id="frm_duns_edit-' + cIdCtrl + '" class="form-control campo-duns" ' + cProp + '>' + ;
+                              '<option value="">-- Seleccione --</option>'
+
+                  FOR nL := 1 TO Len( aListas )
+                     IF Upper( AllTrim( aListas[ nL ][ 'NOMBRE' ] ) ) == Upper( AllTrim( hCampo[ 'TABLA' ] ) )
+                        cClave := Upper( AllTrim( aListas[ nL ][ 'CLAVE' ] ) )
+                        cHtmlSel += '<option value="' + cClave + '"' + ;
+                                    IIf( cClave == Upper( AllTrim( hCampo[ 'VALOR' ] ) ), ' selected', '' ) + '>' + ;
+                                    aListas[ nL ][ 'DESCRIP' ] + '</option>'
+                     ENDIF
+                  NEXT
+
+                  cHtmlSel += '</select></div>'
+                  HTML oForm INLINE ( cHtmlSel )
+
+            ENDCASE
+         NEXT
+      ENDROW oForm
+
+      ROW oForm CLASS 'mt-4 pt-3 border-top'
+         COL oForm GRID 12
+            DEFINE BUTTON GROUP OF oForm
+               BUTTON GROUP LABEL ' Volver a Secciones' ICON '' ;
+                      CLASS 'btn btn-secondary mr-2' ACTION 'VolverSecciones()' OF oForm
+               BUTTON GROUP LABEL ' Guardar Cambios' ICON '' ;
+                      CLASS 'btn btn-primary' ACTION 'GuardarSeccion()' OF oForm
+            ENDGROUP OF oForm
+         ENDCOL oForm
+      ENDROW oForm
+
+
+      SAY ID 'rutas_nav' ;
+          VALUE ( '<span data-secciones="' + cUrlSecciones + '" data-duns="' + cDuns + '" data-ruc="' + cRuc + '" data-seccion="' + cSeccion + '"></span>' ) ;
+          CLASS 'd-none' GRID 12 OF oForm
+
+   ENDFORM oForm
+
+   HTML oWeb
+      <script src="/public/js/duns.js?v=10"></script>
+   ENDTEXT
+
+   INIT WEB oWeb
+RETURN
+@endprg

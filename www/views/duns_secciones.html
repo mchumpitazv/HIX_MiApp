@@ -1,0 +1,75 @@
+@args cTitulo = 'Secciones del Informe', hEmp = NIL
+@prg
+   #include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm, oBrw, oCol, hOptions
+   LOCAL cUrlApi   := URoute( "duns.api" )
+   LOCAL cUrlIndex := URoute( "duns.index" )
+   LOCAL cUrlEdit  := URoute( "duns.edit" )
+
+   IF ValType( hEmp ) != "H"
+      hEmp := { "RUC" => "", "DUNSNUM" => "", "NOMBRE" => "" }
+   ENDIF
+
+   DEFINE WEB oWeb TITLE cTitulo TABLES
+   oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+   HTML oWeb
+      <style>
+         .tabulator { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; border-radius: 6px; overflow: hidden; }
+         .tabulator .tabulator-header { background-color: #1e293b; color: #ffffff; font-weight: 600; border-bottom: 2px solid #0f172a; }
+         .tabulator .tabulator-header .tabulator-col { background-color: #1e293b; color: #ffffff; border-right: 1px solid #334155; }
+         .tabulator .tabulator-header .tabulator-col-title { padding: 4px 2px; letter-spacing: 0.3px; }
+         .tabulator-row { min-height: 34px; }
+         .tabulator-row .tabulator-cell { padding: 7px 10px; color: #334155; }
+         .tabulator-row:hover { background-color: #eff6ff !important; cursor: pointer; }
+      </style>
+   ENDTEXT
+
+   DEFINE FORM oForm ID 'frm_duns_sec' API ( cUrlApi ) OF oWeb
+   INIT FORM oForm CLASS 'container-fluid pt-2'
+
+      ROW oForm CLASS 'mb-3 align-items-center'
+         COL oForm GRID 8
+            SAY VALUE ( '<h5 class="mb-0 text-dark">' + hEmp[ 'NOMBRE' ] + ' <small class="text-muted">(RUC: ' + hEmp[ 'RUC' ] + ' | DUNS: ' + hEmp[ 'DUNSNUM' ] + ')</small></h5>' ) GRID 12 OF oForm
+         ENDCOL oForm
+         COL oForm GRID 4 CLASS 'text-right'
+            DEFINE BUTTON GROUP OF oForm
+               BUTTON GROUP LABEL ' Volver al Listado' ICON '' ;
+                      CLASS 'btn btn-secondary' ACTION 'VolverDuns()' OF oForm
+            ENDGROUP OF oForm
+         ENDCOL oForm
+      ENDROW oForm
+
+      ROW oForm
+         COL oForm GRID 12
+            hOptions := { ;
+               'height'      => '440px', ;
+               'layout'      => 'fitColumns', ;
+               'selectable'  => 1, ;
+               'placeholder' => 'No hay secciones disponibles' ;
+            }
+
+            DEFINE BROWSE oBrw ID 'grid_secciones' OPTIONS hOptions OF oForm
+               COL oCol TO oBrw CONFIG { 'title' => 'Código',    'field' => 'SECCION', 'width' => 110, 'hozAlign' => 'center' }
+               COL oCol TO oBrw CONFIG { 'title' => 'Sección',   'field' => 'NOMBRE',  'minWidth' => 250 }
+               COL oCol TO oBrw CONFIG { 'title' => 'Con Datos', 'field' => 'EXISTE',  'width' => 120, 'hozAlign' => 'center', ;
+                                         'formatter' => 'tickCross', 'formatterParams' => { 'allowEmpty' => .T., 'crossElement' => '' } }
+            INIT BROWSE oBrw
+         ENDCOL oForm
+      ENDROW oForm
+
+      SAY ID 'rutas_nav' ;
+          VALUE ( '<span data-index="' + cUrlIndex + '" data-edit="' + cUrlEdit + '" data-duns="' + hEmp[ 'DUNSNUM' ] + '" data-ruc="' + hEmp[ 'RUC' ] + '"></span>' ) ;
+          CLASS 'd-none' GRID 12 OF oForm
+
+   ENDFORM oForm
+
+   HTML oWeb
+      <script src="/public/js/duns.js?v=10"></script>
+   ENDTEXT
+
+   INIT WEB oWeb
+RETURN
+@endprg
+

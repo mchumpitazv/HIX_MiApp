@@ -1248,3 +1248,248 @@ fig] SECURITY: key 'jwt' uses a published default — replace it in config.json 
 [2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
 [2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
 [2026-12-03 16:29:54] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:42:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 16:42:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 17:13:43] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 17:13:43] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 17:13:43] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 17:13:43] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 17:13:43] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-03 17:13:43] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 17:13:44] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 17:14:19] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 17:14:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/css/lightbox.css]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/lightbox/lightbox.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/js/handlers.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/sidebar/css/styles.css]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.css]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.css]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/tweb/tweb.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/moment/moment.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.js]
+[2026-12-03 17:14:32] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/producto/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-03 18:48:31] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 18:48:38] [ERROR] [worker_http] Handler error [/menu]: Macro not allowed inside @PRG (line 89, @PRG opened at line 2) (line 89)
+[2026-12-03 18:49:52] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:50:36] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:50:42] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:52:33] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:54:04] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:55:17] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:56:05] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:56:20] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:56:28] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-03 18:56:38] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:58:26] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 18:58:28] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 43)
+[2026-12-03 19:01:42] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:01:55] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:03:02] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:03:04] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:05:05] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:05:07] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:05:18] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:07:49] [ERROR] [worker_http] Handler error [/menu]: Syntax error "syntax error at 'LABEL'" (line 40)
+[2026-12-03 19:09:58] [WARN] [router] URoute: ruta 'duns.index' no encontrada
+[2026-12-03 19:09:58] [WARN] [router] URoute: ruta 'duns.reporte' no encontrada
+[2026-12-04 15:07:15] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:07:15] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:07:15] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:07:15] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:07:15] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:07:16] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:07:16] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:07:22] [WARN] [router] URoute: ruta 'duns.index' no encontrada
+[2026-12-04 15:07:22] [WARN] [router] URoute: ruta 'duns.reporte' no encontrada
+[2026-12-04 15:08:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:21:41] [WARN] [router] URoute: ruta 'duns.index' no encontrada
+[2026-12-04 15:21:41] [WARN] [router] URoute: ruta 'duns.reporte' no encontrada
+[2026-12-04 15:21:41] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:21:50] [WARN] [router] URoute: ruta 'duns.index' no encontrada
+[2026-12-04 15:21:50] [WARN] [router] URoute: ruta 'duns.reporte' no encontrada
+[2026-12-04 15:21:50] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:25:03] [WARN] [router] URoute: ruta 'duns.index' no encontrada
+[2026-12-04 15:25:03] [WARN] [router] URoute: ruta 'duns.reporte' no encontrada
+[2026-12-04 15:25:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:29:12] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:29:12] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:29:12] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:29:12] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:29:12] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:29:12] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:29:13] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:29:27] [ERROR] [worker_http] Handler error [/duns]: Syntax error "syntax error at 'CUSUARIO'" (E0030)
+[2026-12-04 15:30:20] [ERROR] [worker_http] Handler error [/duns]: Syntax error "syntax error at 'OFORM'" (line 24)
+[2026-12-04 15:36:04] [ERROR] [worker_http] Handler error [/duns]: Syntax error "syntax error at 'OFORM'" (line 24)
+[2026-12-04 15:38:46] [ERROR] [worker_http] Handler error [/duns]: Syntax error "syntax error at 'OFORM'" (line 27)
+[2026-12-04 15:41:29] [ERROR] [worker_http] Handler error [/duns]: Syntax error "syntax error at 'OFORM'" (line 27)
+[2026-12-04 15:45:40] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:45:40] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:45:40] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:45:40] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:45:40] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 15:45:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:45:41] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:46:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 15:47:05] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:50:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 15:57:03] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:00:59] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:02:14] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:08:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:08:10] [ERROR] [worker_http] Handler error [/duns]: File not found: \duns.html ()
+[2026-12-04 16:09:13] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:10:20] [ERROR] [worker_http] Handler error [/duns/secciones]: Syntax error "syntax error at 'OFORM'" (line 32)
+[2026-12-04 16:10:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:31:17] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:31:21] [ERROR] [worker_http] Handler error [/duns/api]: Syntax error "syntax error at 'CTIPO'" (E0030)
+[2026-12-04 16:32:17] [ERROR] [worker_http] Handler error [/duns/api]: Syntax error "syntax error at 'CTIPO'" (E0030)
+[2026-12-04 16:45:31] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:45:35] [ERROR] [worker_http] Handler error [/duns/api]: Syntax error "syntax error at 'NPAGE'" (E0030)
+[2026-12-04 16:45:57] [ERROR] [worker_http] Handler error [/duns/api]: Syntax error "syntax error at 'NPAGE'" (E0030)
+[2026-12-04 16:46:14] [ERROR] [worker_http] Handler error [/duns/api]: Syntax error "syntax error at 'NPAGE'" (E0030)
+[2026-12-04 16:48:44] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 16:48:55] [ERROR] [worker_http] Handler error [/duns/api]: Unknown or unregistered function symbol (DUNS_SECCIONES)
+[2026-12-04 16:50:06] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:50:11] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:50:47] [ERROR] [worker_http] Handler error [/duns/api]: Unknown or unregistered function symbol (DUNS_SECCIONES)
+[2026-12-04 16:54:15] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:57:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 16:57:47] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 17:01:57] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:06:27] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:13:29] [ERROR] [worker_http] Handler error [/duns/secciones]: Syntax error "syntax error at 'OFORM'" (line 32)
+[2026-12-04 17:15:42] [ERROR] [worker_http] Handler error [/duns/secciones]: Syntax error "syntax error at 'OFORM'" (line 32)
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/notify/notify.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/lightbox/css/lightbox.css]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/lightbox/lightbox.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/css/styles.css]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/tweb.css]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.css]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/js/handlers.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/moment/moment.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/tweb.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.js]
+[2026-12-04 17:18:23] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-04 17:21:01] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/notify/notify.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/notify/notify-runnerxbase.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/bootbox/bootbox.all.min.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/lightbox/lightbox.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/lightbox/css/lightbox.css]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/js/jquery.sidebar.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/css/styles.css]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/sidebar/js/handlers.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/tweb.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/tweb/tweb.css]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/moment/moment.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.js]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.css]
+[2026-12-04 17:21:28] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/duns/files/uhttpd2/uhttpd2.tabulator.js]
+[2026-12-04 17:27:21] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 17:27:21] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 17:27:21] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 17:27:21] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 17:27:21] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 17:27:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 17:27:22] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 17:38:47] [ERROR] [worker_http] Handler error [/duns_api]: Syntax error "syntax error at ')'" (E0030)
+[2026-12-04 17:39:22] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:39:26] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:39:32] [ERROR] [worker_http] Handler error [/duns_api]: Syntax error "syntax error at ')'" (E0030)
+[2026-12-04 17:40:38] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:57:40] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 17:57:45] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:02:07] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:09:10] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:12:02] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:15:47] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:17:51] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:22:00] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 18:58:38] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 19:34:46] [WARN] [router] URoute: ruta 'customer.contrato' no encontrada
+[2026-12-04 19:34:46] [WARN] [router] URoute: ruta 'customer.ajustes' no encontrada
+[2026-12-04 19:34:46] [WARN] [router] URoute: ruta 'pedidos.index' no encontrada
+[2026-12-04 19:34:46] [WARN] [router] URoute: ruta 'reclamos.index' no encontrada
+[2026-12-04 19:34:46] [ERROR] [worker_http] Handler error [/menu]: Argument error (array access)
+[2026-12-04 19:44:19] [WARN] [router] URoute: ruta 'customer.contrato' no encontrada
+[2026-12-04 19:44:19] [WARN] [router] URoute: ruta 'customer.ajustes' no encontrada
+[2026-12-04 19:44:19] [WARN] [router] URoute: ruta 'pedidos.index' no encontrada
+[2026-12-04 19:44:19] [WARN] [router] URoute: ruta 'reclamos.index' no encontrada
+[2026-12-04 19:44:19] [ERROR] [worker_http] Handler error [/menu]: Argument error (array access)
+[2026-12-04 19:44:25] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 19:44:49] [WARN] [config] SECURITY: key 'csrf' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 19:44:49] [WARN] [config] SECURITY: key 'jwt' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 19:44:49] [WARN] [config] SECURITY: key 'session' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 19:44:49] [WARN] [config] SECURITY: key 'token' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 19:44:49] [WARN] [config] SECURITY: key 'resource' uses a published default — replace it in config.json > keys before deploying to production
+[2026-12-04 19:44:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 19:44:50] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 19:44:56] [ERROR] [worker_http] Handler error [/menu]: Argument error (array access)
+[2026-12-04 19:45:13] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 19:45:37] [ERROR] [worker_http] Handler error [/menu]: Argument error (array access)
+[2026-12-04 19:45:37] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 19:48:35] [WARN] [dispatcher] Dispatch: directorio no en whitelist [/.well-known/appspecific/com.chrome.devtools.json]
+[2026-12-04 20:09:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/undefined]
+[2026-12-04 20:09:55] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]
+[2026-12-04 20:10:09] [WARN] [dispatcher] Dispatch: acceso al root bloqueado [/favicon.ico]

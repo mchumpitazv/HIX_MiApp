@@ -1,0 +1,72 @@
+@args cTitulo = 'Informe Comercial DUNS'
+@prg
+   #include "c:/HIX_MiApp/include/tweb.ch"
+
+   LOCAL oWeb, oForm, oBrw, oCol, hOptions
+   LOCAL cUrlApi       := URoute( "duns.api" )
+   LOCAL cUrlSecciones := URoute( "duns.secciones" )
+   LOCAL hCriterios    := { "NOMBRE" => "Nombre / Razón Social", "RUC" => "RUC", "DUNSNUM" => "Número DUNS" }
+
+   DEFINE WEB oWeb TITLE cTitulo TABLES
+   oWeb:cPathTpl := 'C:/HIX_MiApp/www/files/tweb/tpl/'
+
+   HTML oWeb
+      <style>
+         .tabulator { font-family: 'Segoe UI', Roboto, Arial, sans-serif; font-size: 13px; border-radius: 6px; overflow: hidden; }
+         .tabulator .tabulator-header { background-color: #1e293b; color: #ffffff; font-weight: 600; border-bottom: 2px solid #0f172a; }
+         .tabulator .tabulator-header .tabulator-col { background-color: #1e293b; color: #ffffff; border-right: 1px solid #334155; }
+         .tabulator .tabulator-header .tabulator-col-title { padding: 4px 2px; letter-spacing: 0.3px; }
+         .tabulator-row { min-height: 34px; }
+         .tabulator-row .tabulator-cell { padding: 7px 10px; color: #334155; }
+         .tabulator-row:hover { background-color: #eff6ff !important; cursor: pointer; }
+      </style>
+   ENDTEXT
+
+   DEFINE FORM oForm ID 'frm_duns' API ( cUrlApi ) OF oWeb
+   INIT FORM oForm CLASS 'container-fluid pt-2'
+
+      ROW oForm CLASS 'mb-2 align-items-end'
+         SELECT ID 'tipo_busqueda' VALUE 'NOMBRE' LABEL 'Buscar por' KEYVALUE hCriterios GRID 3 OF oForm
+         GET ID 'buscar' VALUE '' LABEL 'Valor a buscar (vacío = todos)' GRID 6 PLACEHOLDER 'Ingrese RUC, DUNS o Nombre...' OF oForm
+         COL oForm GRID 3
+            DEFINE BUTTON GROUP OF oForm
+               BUTTON GROUP ID 'btn_buscar' LABEL ' Buscar' ICON '<i class="fas fa-search"></i>' ;
+                      CLASS 'btn btn-primary btn-block' ACTION 'BuscarDuns()' OF oForm
+            ENDGROUP OF oForm
+         ENDCOL oForm
+      ENDROW oForm
+
+      ROW oForm
+         COL oForm GRID 12
+            hOptions := { ;
+               'height'         => '440px', ;
+               'layout'         => 'fitColumns', ;
+               'selectable'     => 1, ;
+               'pagination'     => .T., ;
+               'paginationMode' => 'remote', ;
+               'paginationSize' => 15, ;
+               'ajaxURL'        => cUrlApi, ;
+               'placeholder'    => 'No se encontraron registros' ;
+            }
+
+            DEFINE BROWSE oBrw ID 'grid_duns' OPTIONS hOptions OF oForm
+               COL oCol TO oBrw CONFIG { 'title' => 'RUC',          'field' => 'RUC',     'width' => 140, 'hozAlign' => 'center' }
+               COL oCol TO oBrw CONFIG { 'title' => 'N° DUNS',      'field' => 'DUNSNUM', 'width' => 140, 'hozAlign' => 'center' }
+               COL oCol TO oBrw CONFIG { 'title' => 'Razón Social', 'field' => 'NOMBRE',  'minWidth' => 250 }
+            INIT BROWSE oBrw
+         ENDCOL oForm
+      ENDROW oForm
+
+      SAY ID 'rutas_nav' ;
+          VALUE ( '<span data-secciones="' + cUrlSecciones + '"></span>' ) ;
+          CLASS 'd-none' GRID 12 OF oForm
+
+   ENDFORM oForm
+
+   HTML oWeb
+      <script src="/public/js/duns.js?v=10"></script>
+   ENDTEXT
+
+   INIT WEB oWeb
+RETURN
+@endprg

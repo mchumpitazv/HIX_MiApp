@@ -3,16 +3,21 @@ function AltoIframe() {
 }
 
 function SeleccionarGrupo( cGrupo ) {
+   // 1. Marcar botón activo en la barra oscura izquierda
    $( '.btn-rail' ).removeClass( 'activo' );
    $( '#frm_menu-rail_' + cGrupo ).addClass( 'activo' );
 
+   // 2. Ocultar todos los submenús de la barra lavanda
+   $( '#frm_menu-sub_dashboard, .grupo-modulo, .grupo-informes' ).addClass( 'd-none' );
+
+   // 3. Mostrar únicamente el grupo elegido
    if ( cGrupo === 'home' ) {
-      $( '.grupo-modulo' ).addClass( 'd-none' );
       $( '#frm_menu-sub_dashboard' ).removeClass( 'd-none' );
       MostrarDashboard( $( '#frm_menu-sub_dashboard' )[ 0 ] );
-   } else {
-      $( '#frm_menu-sub_dashboard' ).addClass( 'd-none' );
+   } else if ( cGrupo === 'modulos' ) {
       $( '.grupo-modulo' ).removeClass( 'd-none' );
+   } else if ( cGrupo === 'informes' ) {
+      $( '.grupo-informes' ).removeClass( 'd-none' );
    }
 }
 
@@ -22,7 +27,7 @@ function MostrarDashboard( btn ) {
 
    var cHtml = '<div class="bg-white p-4 rounded shadow-sm border w-100">' +
                '<h4>Bienvenido, ' + ( typeof NOMBRE_USUARIO !== 'undefined' ? NOMBRE_USUARIO : 'Usuario' ) + '</h4>' +
-               '<p class="text-muted mb-0">Seleccione <b>Módulos</b> a la izquierda para ver las opciones disponibles.</p>' +
+               '<p class="text-muted mb-0">Seleccione <b>Módulos</b> o <b>Informes</b> a la izquierda para ver las opciones disponibles.</p>' +
                '</div>';
 
    $( '#frm_menu-zona_contenido' ).html( cHtml );
@@ -30,6 +35,7 @@ function MostrarDashboard( btn ) {
 
 function IrModulo( cRuta, cTitulo, btn ) {
    if ( !cRuta ) return;
+   console.log('ruta menu=>',cRuta);
 
    $( '.btn-sub' ).removeClass( 'activo' );
    if ( btn ) $( btn ).addClass( 'activo' );
